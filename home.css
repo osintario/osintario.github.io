@@ -246,3 +246,5 @@ nav.main{flex-wrap:nowrap;align-items:center;white-space:nowrap}
 .lab-ex{padding-left:20px;display:grid;gap:10px}
 .lab-ex li span{color:var(--muted)}
 .lab button:disabled{opacity:.5;cursor:wait}
+.doxx-note{grid-column:1/-1;background:var(--paper);border:2px solid var(--warn);border-left-width:6px;border-radius:8px;padding:14px 16px;font-size:14px;line-height:1.55;color:var(--ink)}
+.doxx-note p{margin:0 0 8px}.doxx-note p:last-child{margin:0}

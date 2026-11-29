@@ -9,6 +9,16 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
   const ALL = tr("Todas", "All", "Todas");
   let cat = ALL;
+  const DOXX = '<div class="doxx-note" role="note" id="doxxing"><p><b>⚠️ ' + tr("AVISO IMPORTANTE · ¿Qué es el doxxing?", "IMPORTANT NOTICE · What is doxxing?", "AVISO IMPORTANTE · O que é doxxing?") + "</b></p><p>" +
+    tr("Doxxing es reunir y publicar datos personales de alguien (nombre real, domicilio, teléfono, trabajo, familia, contraseñas filtradas) sin su consentimiento, para exponerlo, intimidarlo o acosarlo. Puede ser delito, y viola las leyes de protección de datos (RGPD en Europa, Ley 25.326 en Argentina, LGPD en Brasil).",
+       "Doxxing means gathering and publishing someone's personal data (real name, home address, phone, workplace, family, leaked passwords) without consent, to expose, intimidate or harass them. It can be a crime and breaches data protection law (GDPR in Europe, Law 25.326 in Argentina, LGPD in Brazil).",
+       "Doxxing é reunir e publicar dados pessoais de alguém (nome real, endereço, telefone, trabalho, família, senhas vazadas) sem consentimento, para expor, intimidar ou assediar. Pode ser crime e viola as leis de proteção de dados (RGPD na Europa, Lei 25.326 na Argentina, LGPD no Brasil).") + "</p><p>" +
+    tr("Estas herramientas están acá para <b>enseñar</b>: muestran cuánto se puede saber de una persona con un par de datos. Úsalas para revisar tu propia exposición y pedir la baja, para ayudar a una víctima con su consentimiento o para investigar estafas y fraudes con base legal. <b>Nunca publiques lo que encuentres.</b>",
+       "These tools are here to <b>teach</b>: they show how much can be learned about a person from a couple of data points. Use them to check your own exposure and request removal, to help a victim with their consent, or to investigate scams and fraud with a legal basis. <b>Never publish what you find.</b>",
+       "Estas ferramentas estão aqui para <b>ensinar</b>: mostram quanto se pode saber de uma pessoa com poucos dados. Use-as para verificar sua própria exposição e pedir a remoção, para ajudar uma vítima com o consentimento dela ou para investigar golpes e fraudes com base legal. <b>Nunca publique o que encontrar.</b>") + "</p><p>" +
+    tr("Muchas venden datos de origen dudoso (brechas, bases compradas) que pueden estar desactualizados o ser de otra persona: confirma siempre antes de concluir. Quien busca es responsable de lo que hace con la información. Por eso esta categoría no aparece en «Todas»: hay que elegirla.",
+       "Many sell data of dubious origin (breaches, purchased databases) that may be outdated or belong to someone else: always confirm before drawing conclusions. Whoever searches is responsible for what they do with the information. That is why this category doesn't appear under “All”: you have to choose it.",
+       "Muitas vendem dados de origem duvidosa (vazamentos, bases compradas) que podem estar desatualizados ou ser de outra pessoa: confirme sempre antes de concluir. Quem busca é responsável pelo que faz com a informação. Por isso esta categoria não aparece em «Todas»: é preciso escolhê-la.") + "</p></div>";
   const PAGE = 24; let limit = PAGE;
   const rows = TOOLS.map((t) => ({ c: t[0], cat: CATS[t[0]][L], n: t[1], d: t[2 + L], s: t[5], u: t[6], a: t[7] || "", i: t[8] || "" }));
   const GD = typeof GUIDED === "undefined" ? [] : GUIDED;
@@ -28,23 +38,24 @@
     const el = $("#chips"); el.innerHTML = "";
     [ALL, ...cats].forEach((c) => {
       const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", String(c === cat));
-      b.innerHTML = esc(c) + '<span class="n">' + (c === ALL ? rows.length : rows.filter((r) => r.cat === c).length) + "</span>";
+      b.innerHTML = esc(c) + '<span class="n">' + (c === ALL ? rows.filter((r) => r.c !== "doxx").length : rows.filter((r) => r.cat === c).length) + "</span>";
       b.onclick = () => { cat = c; limit = PAGE; chips(); render(); }; el.appendChild(b);
     });
   }
   function render() {
     const q = $("#q").value.trim().toLowerCase(), st = $("#st").value, ac = $("#ac").value;
-    const list = rows.filter((r) => (cat === ALL || r.cat === cat) && (st === "all" || r.s === st) &&
+    const list = rows.filter((r) => (cat === ALL ? (r.c !== "doxx" || q) : r.cat === cat) && (st === "all" || r.s === st) &&
       (ac === "all" || (ac === "free" ? !r.a : r.a.includes(ac))) && (!q || (r.n + " " + r.d + " " + r.cat).toLowerCase().includes(q)));
     const shown = list.slice(0, limit);
-    $("#grid").innerHTML = list.length ? shown.map((r) => {
+    const dx = list.some((r) => r.c === "doxx") ? DOXX : "";
+    $("#grid").innerHTML = dx + (list.length ? shown.map((r) => {
       const s = S[r.s];
       const badges = [...r.a].map((k) => '<span class="acc">' + ACC[k] + "</span>").join("");
       const link = r.s === "no" ? '<span class="note">' + tr("No enlazada", "Not linked", "Sem link") + "</span>" :
         '<a class="go" href="' + esc(r.u) + '" target="_blank" rel="noopener noreferrer">' + tr("Abrir", "Open", "Abrir") + "</a>";
       return '<article class="card s-' + r.s + '"><h3>' + esc(r.n) + '<span class="pill ' + s[1] + '">' + s[0] + "</span></h3><p>" + esc(r.d) + "</p>" +
         ((badges || SP[r.n] || AN.includes(r.n) || (r.i && r.s !== "no") || (LA[r.n] && r.s !== "no")) ? '<div class="badges">' + spBadge(r.n) + badges + (AN.includes(r.n) ? '<a class="acc ins" href="' + GP + "#" + slug(r.n) + '">⚠️ ' + tr("Análisis de riesgo de OSINTario", "OSINTario risk analysis", "Análise de risco do OSINTario") + "</a>" : (r.i && r.s !== "no" ? '<a class="acc ins" href="' + GP + "#" + (GD.includes(r.n) ? slug(r.n) : r.i) + '" title="' + tr("Guía de instalación segura", "Safe installation guide", "Guia de instalação segura") + '">🧪 ' + (GD.includes(r.n) ? tr("Paso a paso", "Step by step", "Passo a passo") + " · " : "") + INS[r.i] + "</a>" : "")) + (LA[r.n] && r.s !== "no" ? '<a class="acc live" href="' + TP + "#" + Object.keys(LA[r.n])[0] + '">⚡ ' + tr("Se abre desde Multi-OSINT Lite", "Opens from Multi-OSINT Lite", "Abre a partir do Multi-OSINT Lite") + "</a>" : "") + "</div>" : "") + '<div class="meta"><span class="tag">' + esc(r.cat) + "</span>" + link + "</div></article>";
-    }).join("") : '<div class="empty">' + tr("No hay herramientas con esos filtros. Prueba con otra categoría o borra la búsqueda.", "No tools match these filters. Try another category or clear the search.", "Nenhuma ferramenta com esses filtros. Tente outra categoria ou limpe a busca.") + "</div>";
+    }).join("") : '<div class="empty">' + tr("No hay herramientas con esos filtros. Prueba con otra categoría o borra la búsqueda.", "No tools match these filters. Try another category or clear the search.", "Nenhuma ferramenta com esses filtros. Tente outra categoria ou limpe a busca.") + "</div>");
     let more = $("#grid-more");
     if (!more) { more = document.createElement("div"); more.id = "grid-more"; more.className = "grid-more"; $("#grid").after(more); }
     const left = list.length - shown.length;

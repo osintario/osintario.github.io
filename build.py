@@ -1120,7 +1120,12 @@ def readme():
         rows = [t for t in tools if t[0] == key]
         if not rows:
             continue
-        out += [f"## {names[0]}", "", "| Herramienta | Uso | Estado | Acceso | Instalación |", "|---|---|---|---|---|"]
+        out += [f"## {names[0]}", ""]
+        if key == "doxx":
+            out += ["> **⚠️ AVISO IMPORTANTE · ¿Qué es el doxxing?** Doxxing es reunir y publicar datos personales de alguien (nombre real, domicilio, teléfono, trabajo, familia, contraseñas filtradas) sin su consentimiento, para exponerlo, intimidarlo o acosarlo. Puede ser delito, y viola las leyes de protección de datos (RGPD en Europa, Ley 25.326 en Argentina, LGPD en Brasil).",
+                    ">",
+                    "> Estas herramientas están acá para **enseñar**: muestran cuánto se puede saber de una persona con un par de datos. Úsalas para revisar tu propia exposición y pedir la baja, para ayudar a una víctima con su consentimiento o para investigar estafas y fraudes con base legal. **Nunca publiques lo que encuentres.** Muchas venden datos de origen dudoso que pueden estar desactualizados o ser de otra persona: confirma siempre antes de concluir.", ""]
+        out += ["| Herramienta | Uso | Estado | Acceso | Instalación |", "|---|---|---|---|---|"]
         for t in rows:
             name = t[1] if t[5] == "no" else f"[{t[1]}]({t[6]})"
             out.append(f"| {name} | {t[2]} | {st[t[5]]} | {' '.join(acc[c] for c in t[7]) or 'libre'} | {ins.get(t[8], '') if len(t) > 8 else ''} |")

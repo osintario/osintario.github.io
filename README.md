@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 247 · **Última revisión:** 2026-11-29
+**Herramientas:** 254 · **Última revisión:** 2026-11-29
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -362,6 +362,22 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [roadmap.sh: ciberseguridad](https://roadmap.sh/cyber-security) | Hoja de ruta interactiva y gratuita con lo que hay que aprender para trabajar en ciberseguridad, con recursos por tema. | ✅ Activa | libre |  |
 | [OSINT.link: guías](https://osint.link/my-osint-articles) | Unas 60 guías prácticas de OSINT reunidas en una página: armar el kit, dark web, Telegram, TikTok, Discord, Reddit, GitHub y caza de amenazas con IA. | ✅ Activa | libre |  |
 | [Cartel Watch: biblioteca OSINT](https://cartelwatch.net/library/) | Videos, PDF y recursos sobre cárteles mexicanos, narcotráfico, lavado y reclutamiento, incluida una guía de geolocalización. | ✅ Activa | libre |  |
+
+## ⚠️ Exposición de datos (doxxing)
+
+> **⚠️ AVISO IMPORTANTE · ¿Qué es el doxxing?** Doxxing es reunir y publicar datos personales de alguien (nombre real, domicilio, teléfono, trabajo, familia, contraseñas filtradas) sin su consentimiento, para exponerlo, intimidarlo o acosarlo. Puede ser delito, y viola las leyes de protección de datos (RGPD en Europa, Ley 25.326 en Argentina, LGPD en Brasil).
+>
+> Estas herramientas están acá para **enseñar**: muestran cuánto se puede saber de una persona con un par de datos. Úsalas para revisar tu propia exposición y pedir la baja, para ayudar a una víctima con su consentimiento o para investigar estafas y fraudes con base legal. **Nunca publiques lo que encuentres.** Muchas venden datos de origen dudoso que pueden estar desactualizados o ser de otra persona: confirma siempre antes de concluir.
+
+| Herramienta | Uso | Estado | Acceso | Instalación |
+|---|---|---|---|---|
+| [Lookups.io](https://lookups.io) | Buscador de personas de pago: con un nombre, teléfono, dirección o email arma una ficha con edad, fecha de nacimiento, domicilio, teléfonos, emails y contraseñas filtradas en brechas. Muestra hasta dónde llega la exposición; no publica un formulario de baja (pídela por su página de contacto). Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 💳 pago |  |
+| [UserSearch.ai](https://usersearch.ai) | Plataforma de pago que reúne alias, email, teléfono, personas, vehículos, registros judiciales, filtraciones y más en una sola búsqueda. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [OathNet](https://oathnet.org) | Busca en registros de brechas y logs de malware ladrón de credenciales (stealer logs), además de cuentas de Discord, Steam, Xbox y Roblox; plan gratis limitado. Detrás de una verificación anti-bots. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [CheckLeaked (WhatsApp Checker)](https://whatsapp.checkleaked.cc) | Con un número muestra si tiene WhatsApp, su foto de perfil pública, nombre, estado y si es cuenta de empresa; el mismo sitio busca emails, alias y teléfonos en brechas. Revisa qué muestra tu propio número y ajusta la privacidad de WhatsApp. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 💳 pago |  |
+| [Telespotter](https://github.com/thumpersecure/Telespotter) | Herramienta de línea de comandos (MIT) que rastrea un teléfono en buscadores de personas de EE. UU. (FastPeopleSearch, TruePeopleSearch, Whitepages) y en filtraciones, y une los resultados con nombre y domicilio. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | libre | 🧪 solo en VM |
+| [Truecaller](https://www.truecaller.com) | Identificador de llamadas que muestra el nombre de casi cualquier número porque sus usuarios suben su agenda de contactos. Para quitar tu número: truecaller.com/unlisting. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
+| [Sync.ME](https://sync.me) | Identificador de llamadas que arma nombre y foto a partir de agendas y redes de sus usuarios. Para borrar tu información: sync.me/optout. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
 
 ## Uso responsable
 
