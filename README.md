@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 224 · **Última revisión:** 2026-11-29
+**Herramientas:** 247 · **Última revisión:** 2026-11-29
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -40,6 +40,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Cyber Detective (cipher387)](https://cipher387.github.io/) | Página central de @cyb_detective: colección de 800+ herramientas, mapa mundial de herramientas por país, cajas de herramientas para dominio, IP y teléfono, dorks y APIs para OSINT. | ✅ Activa | libre |  |
 | [Public APIs](https://github.com/public-apis/public-apis) | Lista enorme de APIs gratuitas por tema; la sección de seguridad sirve para armar consultas propias (dispositivos expuestos, CVE, riesgo de email, dominios). | ✅ Activa | libre |  |
 | [OSINT Journo: listas por país](https://github.com/Ghongha007?tab=repositories) | Registros públicos y datos abiertos de India, China y Rusia (empresas, tribunales, gasto público, sanciones), con fecha de verificación de cada enlace. Excluye búsquedas de personas. Muy nuevas (nov-2026). | ✅ Activa | libre |  |
+| [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) | Guía de Bellingcat con cientos de herramientas explicadas por tipo de investigación, con instrucciones, costo y limitaciones de cada una. | ✅ Activa | libre |  |
 
 ## Infraestructura
 
@@ -133,6 +134,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Unavatar](https://unavatar.io) | Muestra la foto de perfil pública asociada a un alias, email o dominio en decenas de plataformas (GitHub, X, YouTube, Gravatar…). Código abierto (MIT); gratis con límite diario, plan pago para más. | ✅ Activa | 💳 pago |  |
 | [Enola](https://github.com/TheYahya/enola) | Busca un alias en cientos de sitios desde la terminal, al estilo Sherlock pero en Go. MIT. | ✅ Activa | libre | 🧪 Go |
 | [HackUnderway CLI](https://github.com/HackUnderway/hackunderway-cli) | Consola en Python con 7 módulos (alias, X, TikTok, Instagram, email, teléfono, dominio) e informes TXT/PDF. El cliente es MIT, pero cada consulta usa créditos pagos de la API de Hack Underway. | ✅ Activa | 🔑 registro 💳 pago | 🧪 Python |
+| [FaceCheck.ID](https://facecheck.id) | Búsqueda inversa por rostro en sitios públicos para detectar perfiles falsos y estafas. Datos biométricos (RGPD art. 9): solo con base legal clara, como estafas, suplantación o una investigación encargada. Búsquedas completas pagas. | ⚠️ Con precaución | 💳 pago |  |
 
 ## Brechas
 
@@ -186,6 +188,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Panoramax](https://panoramax.fr/) | Alternativa abierta a Street View: fotos de campo (360° o no) federadas por OpenStreetMap Francia, IGN y municipios, con datos libres. Cobertura fuerte en Francia y Europa. | ✅ Activa | libre |  |
 | [Lookmap (Apple Look Around)](https://lookmap.skzk.dev/) | Mapa web que muestra las panorámicas de Apple Look Around desde cualquier navegador, útil donde Apple tiene imágenes más nuevas que Google. MIT; usa una API no oficial de Apple, puede dejar de funcionar. | ✅ Activa | libre |  |
 | [Pano Date Resolver](https://pano-date.emily.bz/) | Calcula la fecha y hora exacta (±2 s) en que se tomó una panorámica de Google Street View a partir de su URL completa. Gratis; código abierto sin licencia declarada. | ✅ Activa | libre |  |
+| [Argos Atlas](https://argosatlas.com) | Mapa en vivo con más de 200.000 cámaras públicas (tráfico, turismo) junto a vuelos, barcos, sucesos e infraestructura. Sirve para verificar lugares y eventos; no lo uses para vigilar personas. Plan pago para funciones avanzadas; el sitio no permite verlo embebido en otras páginas. | ✅ Activa | 💳 pago |  |
 
 ## Telegram
 
@@ -198,6 +201,10 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [4CAT](https://github.com/digitalmethodsinitiative/4cat) | Captura y análisis de datos sociales, incluido Telegram. | 🟡 Con límites | 🔑 registro | 🧪 Docker |
 | Mapas de usuarios cercanos | Telegram retiró la función en 2024 y su uso es rastreo de personas. | ❌ Descartada | libre |  |
 | [Telegram Phone Number Checker](https://github.com/bellingcat/telegram-phone-number-checker) | Herramienta de Bellingcat que comprueba si un número tiene cuenta de Telegram y muestra su alias e ID públicos. Necesita tu propia cuenta y API de Telegram. MIT. | ✅ Activa | 🔑 registro | 🧪 Python |
+| [Telethon](https://github.com/LonamiWebs/Telethon) | Biblioteca de Python (MIT) para la API de Telegram: base de casi todos los scripts de monitoreo y descarga de canales públicos. Necesita tu propia cuenta y claves de API; usa una cuenta de investigación, no la personal. | ✅ Activa | 🔑 registro | 🧪 Python |
+| [Telegram Tracker](https://github.com/estebanpdl/telegram-tracker) | Descarga canales públicos de Telegram y arma un dataset de mensajes y un grafo de reenvíos entre canales (Gephi). Apache 2.0; necesita cuenta y API de Telegram. | ✅ Activa | 🔑 registro | 🧪 Python |
+| [TgWitness](https://github.com/phishdestroy/TgWitness) | Captura historiales de Telegram, registra ediciones y borrados que observa y genera un informe verificable para usar como evidencia. MIT, proyecto nuevo (v1.0, nov-2026); tiene una demo con un caso ficticio. | ✅ Activa | 🔑 registro | 🧪 instalador oficial |
+| [Wayback Machine: colección Telegram](https://web.archive.org/collection-search/telegram/) | Búsqueda en las capturas de canales de Telegram que guardó Internet Archive: sirve para ver mensajes de canales borrados o editados. | ✅ Activa | libre |  |
 
 ## Redes sociales
 
@@ -207,6 +214,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Osintgram](https://github.com/Datalux/Osintgram) | Análisis de cuentas de Instagram. Exige login y viola los términos de Instagram. | ⚠️ Con precaución | 🔑 registro | 🧪 Python |
 | [Social Media Image Search](https://cse.google.com/cse?cx=d1ef98853a52a426f) | Buscador de Google (BDE Analytics) que busca imágenes solo en Reddit, YouTube, X, Facebook, Instagram, Tumblr, LinkedIn y Snapchat. | ✅ Activa | libre |  |
 | [TTAnon](https://ttanon.com/) | Visor web para ver perfiles y videos públicos de TikTok sin cuenta. Sitio de terceros detrás de una verificación antibots: no cargues datos personales. | 🟡 Con límites | libre |  |
+| [Open Measures](https://public.openmeasures.io) | Búsqueda pública y gráficos de tendencia en Telegram, Gab, 4chan, Bluesky, Truth Social, TikTok, VK, Rumble y otras redes alternativas. Gratis en su versión pública; plan profesional pago. | ✅ Activa | 💳 pago |  |
 
 ## Empresas y registros
 
@@ -243,6 +251,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Onioff | Inspector de URLs .onion. Abandonado desde 2019. | ❌ Descartada | libre |  |
 | [Dark Web Scraper (Apify)](https://apify.com/epcsht/darkweb-scraper) | Rastrea un sitio .onion buscando wallets, claves y contactos. | 🟡 Con límites | 🔑 registro 💳 pago |  |
 | The Hidden Wiki | Directorio lleno de estafas y contenido ilegal. Usa Ahmia. | ❌ Descartada | libre |  |
+| [Robin](https://github.com/apurvsinghgautam/robin) | Investigación de la dark web asistida por IA: refina la consulta, busca en motores .onion vía Tor, filtra y arma un informe. MIT; corre en Docker y puede usar un modelo local (Ollama) para no enviar datos a la nube. | ✅ Activa | libre | 🧪 Docker |
 
 ## Forense digital
 
@@ -334,6 +343,25 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS) | Agentes de IA autónomos de Stanford (Apache 2.0) que buscan y explotan vulnerabilidades. El alcance solo se indica en el prompt, sin bloqueo técnico; necesita claves pagas de LLM. Usar solo en laboratorio propio. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 | [Strix](https://github.com/usestrix/strix) | Agentes de IA que hacen pentesting de apps y APIs y validan lo que encuentran con pruebas de concepto (Apache 2.0). El alcance lo controla el propio agente. Solo en sistemas propios y dentro de una VM. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Sistema de agentes de IA que ejecuta pentests completos con herramientas de Kali en Docker (MIT + EULA). Corre como root con acceso al Docker del equipo. Solo en una VM dedicada y con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
+| [BBOT](https://github.com/blacklanternsecurity/bbot) | Framework de reconocimiento de Black Lantern Security: subdominios, puertos, tecnologías, nubes y correos de un objetivo con cientos de módulos. AGPL-3.0. Los módulos activos escanean: solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 Python |
+
+## Aprender y practicar (gratis)
+
+| Herramienta | Uso | Estado | Acceso | Instalación |
+|---|---|---|---|---|
+| [TryHackMe](https://tryhackme.com/room/ohsintroom) | Laboratorios guiados en el navegador, de principiante a analista; la sala gratuita OhSINT es un buen primer reto de OSINT. Muchas salas gratis con cuenta; plan pago para el resto. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [picoCTF](https://picoctf.org) | Competencia y práctica permanente de la Universidad Carnegie Mellon, pensada para estudiantes: criptografía, forense, web y más. Gratis con cuenta. | ✅ Activa | 🔑 registro |  |
+| [OverTheWire](https://overthewire.org/wargames/) | Juegos de guerra por SSH para aprender Linux y seguridad paso a paso (Bandit es el punto de partida). Gratis y sin cuenta. | ✅ Activa | libre |  |
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Curso gratuito de seguridad web de los creadores de Burp Suite, con teoría y laboratorios prácticos. Gratis con cuenta. | ✅ Activa | 🔑 registro |  |
+| [Hack The Box](https://www.hackthebox.com) | Máquinas y desafíos de hacking ético, más la Academy con cursos. Hay contenido gratis con cuenta; plan pago para el resto. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [CyberDefenders](https://cyberdefenders.org) | Laboratorios de blue team: forense, análisis de memoria y red, caza de amenazas, con evidencias reales para descargar. Gratis con cuenta y plan pago. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [LetsDefend](https://letsdefend.io) | Simulador de SOC: alertas, casos y cursos para practicar como analista. Gratis con cuenta y plan pago. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [Blue Team Labs Online](https://blueteamlabs.online) | Retos defensivos de investigación de incidentes, OSINT y forense. Gratis con cuenta y plan pago. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [Splunk Boss of the SOC](https://bots.splunk.com) | Escenarios de investigación de Splunk (BOTS) con datos de ataques reales para practicar búsqueda y análisis. Gratis con cuenta. | ✅ Activa | 🔑 registro |  |
+| [Linux Journey](https://linuxjourney.com) | Curso gratuito y sin cuenta para aprender Linux desde cero (comandos, permisos, procesos, red): la base para instalar herramientas OSINT. | ✅ Activa | libre |  |
+| [roadmap.sh: ciberseguridad](https://roadmap.sh/cyber-security) | Hoja de ruta interactiva y gratuita con lo que hay que aprender para trabajar en ciberseguridad, con recursos por tema. | ✅ Activa | libre |  |
+| [OSINT.link: guías](https://osint.link/my-osint-articles) | Unas 60 guías prácticas de OSINT reunidas en una página: armar el kit, dark web, Telegram, TikTok, Discord, Reddit, GitHub y caza de amenazas con IA. | ✅ Activa | libre |  |
+| [Cartel Watch: biblioteca OSINT](https://cartelwatch.net/library/) | Videos, PDF y recursos sobre cárteles mexicanos, narcotráfico, lavado y reclutamiento, incluida una guía de geolocalización. | ✅ Activa | libre |  |
 
 ## Uso responsable
 
