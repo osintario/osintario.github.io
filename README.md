@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 222 · **Última revisión:** 2026-11-27
+**Herramientas:** 224 · **Última revisión:** 2026-11-29
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -72,6 +72,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [theHarvester](https://github.com/laramies/theHarvester) | Emails, subdominios y nombres de un dominio. | ✅ Activa | libre | 🧪 Python |
 | [Wayback Machine](https://web.archive.org) | Versiones archivadas de sitios web. | ✅ Activa | libre |  |
 | [Archive.today](https://archive.ph) | Archivo de páginas que a veces captura lo que Wayback no. | ✅ Activa | libre |  |
+| [Netcraft Site Report](https://sitereport.netcraft.com) | Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro. | ✅ Activa | libre |  |
 | [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) | Reconocimiento web todo en uno. | ✅ Activa | libre | 🧪 Python |
 
 ## Amenazas
@@ -314,6 +315,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 |---|---|---|---|---|
 | [X-osint](https://github.com/TermuxHackz/X-osint) | Framework de terminal (Linux/Termux) con 17 módulos: IP, email, teléfono, subdominios, CVE, metadatos, infostealers. El instalador pide sudo: revísalo y úsalo en una VM. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Reconocimiento automatizado con más de 200 módulos. Sin cambios desde nov-2023: algunos módulos fallan. | 🟡 Con límites | libre | 🧪 Python |
+| [Google Pinpoint](https://journaliststudio.google.com/pinpoint/about) | Herramienta de Google Journalist Studio para buscar y analizar miles de documentos, PDF manuscritos, audios y correos (OCR, transcripción, entidades). Gratis con cuenta de Google; los archivos quedan en la nube de Google: no subas datos sensibles de un caso. | ✅ Activa | 🔑 registro |  |
 | [Recon-ng](https://github.com/lanmaster53/recon-ng) | Framework modular de reconocimiento. | ✅ Activa | libre | 🧪 Python |
 | [Maltego](https://www.maltego.com) | Grafos de relaciones entre entidades. | 🟡 Con límites | 🔑 registro 💳 pago | 🧪 instalador oficial |
 | [OSINT Case](https://osintcase.com/) | Espacio de trabajo de casos en el navegador, sin cuenta: sujetos, vínculos, mapa, línea de tiempo y evidencias con SHA-256 y cadena de custodia. GPL-3.0, proyecto nuevo. | ✅ Activa | libre |  |

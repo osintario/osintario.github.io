@@ -5,7 +5,7 @@
    instalación (9.º campo, opcional): "py" Python · "go" Go · "docker" Docker · "vm" solo en máquina virtual · "app" instalador oficial
    (enlaza cada ficha con la guía de instalación segura)
    Para sumar una herramienta: agrega una fila y actualiza REVIEWED. */
-const REVIEWED = "2026-11-27";
+const REVIEWED = "2026-11-29";
 const CATS = {
   col: ["Colecciones", "Collections", "Coleções"],
   infra: ["Infraestructura", "Infrastructure", "Infraestrutura"],
@@ -58,6 +58,7 @@ const TOOLS = [
 ["dns","theHarvester","Emails, subdominios y nombres de un dominio.","Emails, subdomains and names for a domain.","Emails, subdomínios e nomes de um domínio.","ok","https://github.com/laramies/theHarvester","","py"],
 ["dns","Wayback Machine","Versiones archivadas de sitios web.","Archived versions of websites.","Versões arquivadas de sites.","ok","https://web.archive.org",""],
 ["dns","Archive.today","Archivo de páginas que a veces captura lo que Wayback no.","Page archive that sometimes captures what Wayback misses.","Arquivo de páginas que às vezes captura o que o Wayback não pega.","ok","https://archive.ph",""],
+["dns","Netcraft Site Report","Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro.","Site profile: hosting, IP and ASN, name servers, registrar, date first seen and technologies. Free, no sign-up.","Ficha de um site: hospedagem, IP e ASN, servidores DNS, registrador, data em que foi visto pela primeira vez e tecnologias. Grátis, sem cadastro.","ok","https://sitereport.netcraft.com",""],
 ["dns","FinalRecon","Reconocimiento web todo en uno.","All-in-one web recon.","Reconhecimento web tudo em um.","ok","https://github.com/thewhiteh4t/FinalRecon","","py"],
 ["threat","VirusTotal","Análisis de archivos, URLs, dominios e IPs.","Analysis of files, URLs, domains and IPs.","Análise de arquivos, URLs, domínios e IPs.","ok","https://www.virustotal.com",""],
 ["threat","AlienVault OTX","Indicadores de compromiso compartidos por la comunidad.","Community-shared indicators of compromise.","Indicadores de comprometimento compartilhados pela comunidade.","ok","https://otx.alienvault.com",""],
@@ -230,6 +231,7 @@ const TOOLS = [
 ["sec","DarkFly-Tool","Menú de Termux que instala 500+ herramientas. Abandonado desde 2019 (Python 2), con código ofuscado que no se puede revisar y 7 herramientas de spam de SMS. No recomendado.","Termux menu that installs 500+ tools. Abandoned since 2019 (Python 2), with obfuscated code that cannot be reviewed and 7 SMS spam tools. Not recommended.","Menu do Termux que instala 500+ ferramentas. Abandonado desde 2019 (Python 2), com código ofuscado que não se pode rever e 7 ferramentas de spam de SMS. Não recomendado.","risk","https://github.com/Ranginang67/DarkFly-Tool",""],
 ["auto","X-osint","Framework de terminal (Linux/Termux) con 17 módulos: IP, email, teléfono, subdominios, CVE, metadatos, infostealers. El instalador pide sudo: revísalo y úsalo en una VM.","Terminal framework (Linux/Termux) with 17 modules: IP, email, phone, subdomains, CVE, metadata, infostealers. The installer needs sudo: review it and use a VM.","Framework de terminal (Linux/Termux) com 17 módulos: IP, email, telefone, subdomínios, CVE, metadados, infostealers. O instalador pede sudo: revise e use uma VM.","risk","https://github.com/TermuxHackz/X-osint","","vm"],
 ["auto","SpiderFoot","Reconocimiento automatizado con más de 200 módulos. Sin cambios desde nov-2023: algunos módulos fallan.","Automated recon with 200+ modules. No changes since Nov 2023: some modules fail.","Reconhecimento automatizado com mais de 200 módulos. Sem mudanças desde nov-2023: alguns módulos falham.","lim","https://github.com/smicallef/spiderfoot","","py"],
+["auto","Google Pinpoint","Herramienta de Google Journalist Studio para buscar y analizar miles de documentos, PDF manuscritos, audios y correos (OCR, transcripción, entidades). Gratis con cuenta de Google; los archivos quedan en la nube de Google: no subas datos sensibles de un caso.","Google Journalist Studio tool to search and analyse thousands of documents, handwritten PDFs, audio and emails (OCR, transcription, entities). Free with a Google account; files stay in Google's cloud: don't upload sensitive case data.","Ferramenta do Google Journalist Studio para buscar e analisar milhares de documentos, PDFs manuscritos, áudios e e-mails (OCR, transcrição, entidades). Grátis com conta Google; os arquivos ficam na nuvem do Google: não envie dados sensíveis de um caso.","ok","https://journaliststudio.google.com/pinpoint/about","l"],
 ["auto","Recon-ng","Framework modular de reconocimiento.","Modular reconnaissance framework.","Framework modular de reconhecimento.","ok","https://github.com/lanmaster53/recon-ng","","py"],
 ["auto","Maltego","Grafos de relaciones entre entidades.","Entity relationship graphs.","Grafos de relações entre entidades.","lim","https://www.maltego.com","lp","app"],
 ["auto","OSINT Case","Espacio de trabajo de casos en el navegador, sin cuenta: sujetos, vínculos, mapa, línea de tiempo y evidencias con SHA-256 y cadena de custodia. GPL-3.0, proyecto nuevo.","In-browser case workspace, no account: subjects, links, map, timeline and evidence with SHA-256 and chain of custody. GPL-3.0, new project.","Espaço de trabalho de casos no navegador, sem conta: sujeitos, vínculos, mapa, linha do tempo e evidências com SHA-256 e cadeia de custódia. GPL-3.0, projeto novo.","ok","https://osintcase.com/",""],
@@ -254,6 +256,9 @@ const TOOLS = [
    Clave = nombre exacto de la herramienta en TOOLS; {q} se reemplaza por el dato buscado.
    Tipos: domain, ip, alias, email, phone, onion. Para sumar una: agrega su nombre aquí y corre build.py. */
 const LAUNCH = {
+ "Netcraft Site Report": {
+  "domain": "https://sitereport.netcraft.com/?url={q}"
+ },
  "Shodan": {
   "domain": "https://www.shodan.io/search?query=hostname%3A{q}",
   "ip": "https://www.shodan.io/host/{q}"
