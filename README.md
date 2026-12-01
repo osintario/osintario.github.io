@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 254 · **Última revisión:** 2026-11-29
+**Herramientas:** 257 · **Última revisión:** 2026-12-01
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -156,6 +156,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Google Lens](https://lens.google) | Búsqueda visual y de objetos. | ✅ Activa | libre |  |
 | [Yandex Images](https://yandex.com/images) | Búsqueda inversa fuerte en rostros y lugares. | ✅ Activa | libre |  |
 | [InVID-WeVerify](https://weverify.eu/verification-plugin/) | Verificación de videos y fotogramas. | ✅ Activa | libre |  |
+| [Content Credentials Verify (C2PA)](https://contentcredentials.org/verify) | Lee las credenciales de contenido C2PA de una imagen o video: quién lo creó, con qué cámara o app, si se editó o se generó con IA. Gratis; si no hay credenciales no prueba nada. | ✅ Activa | libre |  |
 | [FOCA](https://github.com/ElevenPaths/FOCA) | Metadatos en documentos de una organización. Sin cambios desde 2021, solo Windows. | 🟡 Con límites | libre |  |
 | [Hunchly](https://www.hunch.ly) | Captura y registro automático de la investigación. | 🟡 Con límites | 💳 pago |  |
 | [WebPreserver](https://webpreserver.com/) | Extensión que captura páginas y redes sociales completas como evidencia con fecha y metadatos, en lote. De pago. | ✅ Activa | 💳 pago |  |
@@ -324,6 +325,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 |---|---|---|---|---|
 | [X-osint](https://github.com/TermuxHackz/X-osint) | Framework de terminal (Linux/Termux) con 17 módulos: IP, email, teléfono, subdominios, CVE, metadatos, infostealers. El instalador pide sudo: revísalo y úsalo en una VM. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Reconocimiento automatizado con más de 200 módulos. Sin cambios desde nov-2023: algunos módulos fallan. | 🟡 Con límites | libre | 🧪 Python |
+| [OSINT Toolkit (ayxkaddd)](https://github.com/ayxkaddd/Osint-ToolKit) | Espacio de trabajo web autoalojado para investigaciones: alias en ~700 sitios, email, teléfono, dominio, IP y Telegram, guardados por caso con grafo, línea de tiempo y pivotes. MIT; algunos módulos piden claves API. | ✅ Activa | libre | 🧪 Python |
+| [SlopTotal](https://github.com/pablocaeg/sloptotal) | «VirusTotal del texto con IA»: 23 detectores abiertos puntúan si un texto, PDF o página fue escrito por IA, con el voto de cada motor. MIT; se instala con Docker y corre en tu equipo. Es un indicio, no una prueba. | ✅ Activa | libre | 🧪 Docker |
 | [Google Pinpoint](https://journaliststudio.google.com/pinpoint/about) | Herramienta de Google Journalist Studio para buscar y analizar miles de documentos, PDF manuscritos, audios y correos (OCR, transcripción, entidades). Gratis con cuenta de Google; los archivos quedan en la nube de Google: no subas datos sensibles de un caso. | ✅ Activa | 🔑 registro |  |
 | [Recon-ng](https://github.com/lanmaster53/recon-ng) | Framework modular de reconocimiento. | ✅ Activa | libre | 🧪 Python |
 | [Maltego](https://www.maltego.com) | Grafos de relaciones entre entidades. | 🟡 Con límites | 🔑 registro 💳 pago | 🧪 instalador oficial |
