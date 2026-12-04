@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 257 · **Última revisión:** 2026-12-01
+**Herramientas:** 269 · **Última revisión:** 2026-12-04
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -75,6 +75,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Archive.today](https://archive.ph) | Archivo de páginas que a veces captura lo que Wayback no. | ✅ Activa | libre |  |
 | [Netcraft Site Report](https://sitereport.netcraft.com) | Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro. | ✅ Activa | libre |  |
 | [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) | Reconocimiento web todo en uno. | ✅ Activa | libre | 🧪 Python |
+| [ICANN Lookup](https://lookup.icann.org) | Buscador oficial de ICANN para datos de registro (RDAP) de dominios, IP y ASN: registrador, fechas, estado y contactos cuando son públicos. | ✅ Activa | libre |  |
 
 ## Amenazas
 
@@ -90,6 +91,9 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Pulsedive](https://pulsedive.com) | Inteligencia de amenazas gratuita: reputación de IP, dominios y URL con enriquecimiento y fuentes. Registro para más consultas. | ✅ Activa | 🔑 registro |  |
 | [Vulners](https://vulners.com) | Buscador de vulnerabilidades: CVE, exploits públicos y boletines de fabricantes en un solo lugar. Registro para la API. | ✅ Activa | 🔑 registro |  |
 | [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) | Reglas de detección, consultas de caza e IOC contra marcos de ataque con agentes de IA (ARTEX, PentAGI, HexStrike…) para Sigma, Sentinel, Splunk, Elastic, Zeek, Suricata y YARA. MIT, muy nuevo. | ✅ Activa | libre |  |
+| [AbuseIPDB](https://www.abuseipdb.com) | Reputación de una IP según los reportes de abuso de la comunidad (escaneos, fuerza bruta, spam), con fechas y categorías. Buscar es gratis; la API pide registro. | ✅ Activa | libre |  |
+| [URLhaus (abuse.ch)](https://urlhaus.abuse.ch) | Base pública de URLs que distribuyen malware, con el tipo de amenaza, el estado y quién lo reportó. De abuse.ch, gratis. | ✅ Activa | libre |  |
+| [ThreatFox (abuse.ch)](https://threatfox.abuse.ch) | Indicadores de compromiso (IP, dominios, URL, hashes) asociados a familias de malware y servidores C2. De abuse.ch, gratis. | ✅ Activa | libre |  |
 
 ## Código y secretos
 
@@ -101,6 +105,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [searchcode](https://searchcode.com/) | Busca fragmentos de código en millones de proyectos públicos de varias plataformas. | ✅ Activa | libre |  |
 | [GHunt](https://github.com/mxrch/GHunt) | Investigación de cuentas de Google. Usa una cuenta de investigación. | ⚠️ Con precaución | 🔑 registro | 🧪 Python |
 | [PublicWWW](https://publicwww.com) | Busca código fuente de páginas web: quién usa un mismo script, ID de Analytics o firma. Resultados gratis limitados; el resto es pago. | ✅ Activa | 💳 pago |  |
+| [SecretFinder](https://github.com/m4ll0k/SecretFinder) | Busca claves de API, tokens y otros secretos dentro de archivos JavaScript de un sitio. GPL-3.0; sin cambios desde may-2024. | 🟡 Con límites | libre | 🧪 Python |
 
 ## Personas
 
@@ -216,6 +221,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Social Media Image Search](https://cse.google.com/cse?cx=d1ef98853a52a426f) | Buscador de Google (BDE Analytics) que busca imágenes solo en Reddit, YouTube, X, Facebook, Instagram, Tumblr, LinkedIn y Snapchat. | ✅ Activa | libre |  |
 | [TTAnon](https://ttanon.com/) | Visor web para ver perfiles y videos públicos de TikTok sin cuenta. Sitio de terceros detrás de una verificación antibots: no cargues datos personales. | 🟡 Con límites | libre |  |
 | [Open Measures](https://public.openmeasures.io) | Búsqueda pública y gráficos de tendencia en Telegram, Gab, 4chan, Bluesky, Truth Social, TikTok, VK, Rumble y otras redes alternativas. Gratis en su versión pública; plan profesional pago. | ✅ Activa | 💳 pago |  |
+| [Filmot](https://filmot.com) | Busca frases dentro de los subtítulos de YouTube (automáticos y manuales): más de 1.700 millones de transcripciones, con filtros por canal e idioma. Gratis; la cuenta solo suma notas y alertas. | ✅ Activa | libre |  |
+| [NetSoc OSINT](https://github.com/XDeadHackerX/NetSoc_OSINT) | Herramienta de consola para buscar perfiles públicos en redes sociales por alias. GPL-3.0; sin cambios desde sep-2023. | 🟡 Con límites | libre | 🧪 Python |
 
 ## Empresas y registros
 
@@ -318,6 +325,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | Captura tráfico Wi-Fi para pruebas de seguridad de WPA/WPA2 (junto con hcxtools y Hashcat). Solo en redes propias o con autorización escrita. | ⚠️ Con precaución | libre |  |
 | [RedRoot](https://github.com/agampreet-singh) | Repo retirado de GitHub (404 desde el 25-nov-2026); se conserva el análisis. Framework ofensivo en Python (MIT) con 30+ módulos: phishing, backdoor, DoS, Wi-Fi. El módulo Bluetooth que roba contactos y SMS no es público: en el repo solo muestra «MODULE LOCKED». Solo en laboratorio propio. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [DarkFly-Tool](https://github.com/Ranginang67/DarkFly-Tool) | Menú de Termux que instala 500+ herramientas. Abandonado desde 2019 (Python 2), con código ofuscado que no se puede revisar y 7 herramientas de spam de SMS. No recomendado. | ⚠️ Con precaución | libre |  |
+| [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Escáner de Tencent Zhuque Lab para infraestructura de IA: detecta Ollama, vLLM, n8n o ComfyUI expuestos con CVE conocidas, audita servidores MCP y skills de agentes y prueba modelos contra jailbreaks. Apache 2.0. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 Docker |
+| [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) | Colección de 150+ herramientas y técnicas de red team ordenadas por fase (reconocimiento, acceso inicial, persistencia, movimiento lateral…); es la pareja ofensiva de BlueTeam-Tools. Sin licencia declarada. Para estudiar y para laboratorios autorizados. | ⚠️ Con precaución | libre |  |
 
 ## Frameworks, IA y automatización
 
@@ -365,6 +374,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [roadmap.sh: ciberseguridad](https://roadmap.sh/cyber-security) | Hoja de ruta interactiva y gratuita con lo que hay que aprender para trabajar en ciberseguridad, con recursos por tema. | ✅ Activa | libre |  |
 | [OSINT.link: guías](https://osint.link/my-osint-articles) | Unas 60 guías prácticas de OSINT reunidas en una página: armar el kit, dark web, Telegram, TikTok, Discord, Reddit, GitHub y caza de amenazas con IA. | ✅ Activa | libre |  |
 | [Cartel Watch: biblioteca OSINT](https://cartelwatch.net/library/) | Videos, PDF y recursos sobre cárteles mexicanos, narcotráfico, lavado y reclutamiento, incluida una guía de geolocalización. | ✅ Activa | libre |  |
+| [Gralhix: ejercicios de OSINT](https://www.gralhix.com/list-of-osint-exercises/) | Lista gratuita de ejercicios de OSINT de Sofia Santos (geolocalización, cronología, verificación), de 1 a 4 tareas por página y con soluciones completas. | ✅ Activa | libre |  |
+| [Megalodon (Wireshark en el navegador)](https://heindall92.github.io/megalodon/) | Laboratorio de Wireshark que corre entero en el navegador, sin instalar nada ni cuenta: 8 capturas, 32 lecciones y 58 retos con corrección al instante, de TCP a ataques web. Gratis; el repo declara licencia propia. | ✅ Activa | libre |  |
 
 ## ⚠️ Exposición de datos (doxxing)
 
@@ -381,6 +392,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Telespotter](https://github.com/thumpersecure/Telespotter) | Herramienta de línea de comandos (MIT) que rastrea un teléfono en buscadores de personas de EE. UU. (FastPeopleSearch, TruePeopleSearch, Whitepages) y en filtraciones, y une los resultados con nombre y domicilio. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [Truecaller](https://www.truecaller.com) | Identificador de llamadas que muestra el nombre de casi cualquier número porque sus usuarios suben su agenda de contactos. Para quitar tu número: truecaller.com/unlisting. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
 | [Sync.ME](https://sync.me) | Identificador de llamadas que arma nombre y foto a partir de agendas y redes de sus usuarios. Para borrar tu información: sync.me/optout. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
+| [Revealer.US](https://revealer.us) | Busca un alias o email en más de 1.000 sitios y lo cruza con brechas y registros de infostealers; también ofrece búsqueda de personas. Plan gratis limitado y planes pagos. Baja en revealer.us/opt-out. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 
 ## Uso responsable
 
