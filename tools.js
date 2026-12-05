@@ -439,6 +439,15 @@ function selectTool(key) {
 }
 document.querySelectorAll(".tool-nav button").forEach((b) => b.addEventListener("click", () => selectTool(b.dataset.tool)));
 
+/* «Usar aquí»: si la herramienta se puede cargar en un marco (DIREMBED, generado desde EMBED), enlace a la página con la consulta
+   en el fragmento (#), que el navegador no envía al servidor. */
+function embedHere(u) {
+  if (typeof DIREMBED === "undefined") return null;
+  let h; try { h = new URL(u).host; } catch (e) { return null; }
+  const sl = DIREMBED[h]; if (!sl) return null;
+  return ["usar-aqui.html", "use-here.html", "usar-aqui-pt.html"][LI] + "#" + sl + "|" + encodeURIComponent(u);
+}
+
 /* Atajos a herramientas del directorio que aceptan el dato en la URL (dirlinks.js, generado desde directory.js). */
 function dirLaunchers(kind, q, existing) {
   if (typeof DIRLINKS === "undefined") return [];
@@ -532,7 +541,12 @@ async function renderReport(r, prog) {
   if (r.links.length) {
     wrap.append(el("h4", { class: "cat", text: `${tr("Revisión manual", "Manual review", "Revisão manual")} (${r.links.length})` }));
     const grid = el("div", { class: "links" });
-    r.links.forEach(([n, u]) => { const s = safeUrl(u); if (s) grid.append(el("a", { href: s, target: "_blank", rel: "noopener noreferrer" }, n, el("span", { text: new URL(s).hostname }))); });
+    r.links.forEach(([n, u]) => {
+      const s = safeUrl(u); if (!s) return;
+      grid.append(el("a", { href: s, target: "_blank", rel: "noopener noreferrer" }, n, el("span", { text: new URL(s).hostname })));
+      const here = embedHere(s);
+      if (here) grid.append(el("a", { href: here, class: "here" }, "▶ " + n, el("span", { text: tr("abrir aquí, sin salir de OSINTario", "open here, without leaving OSINTario", "abrir aqui, sem sair do OSINTario") })));
+    });
     wrap.append(grid);
   }
   wrap.append(el("p", { class: "disclaimer", text: report.disclaimer }));

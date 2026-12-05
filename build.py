@@ -14,6 +14,7 @@ TOOLSP = {"es": "herramientas.html", "en": "tools-en.html", "pt": "ferramentas.h
 STARP = {"es": "estrella.html", "en": "star.html", "pt": "estrela.html"}
 GUIDEP = {"es": "instalacion-segura.html", "en": "safe-install.html", "pt": "instalacao-segura.html"}
 LABP = {"es": "laboratorio.html", "en": "lab.html", "pt": "lab-pt.html"}
+EMBEDP = {"es": "usar-aqui.html", "en": "use-here.html", "pt": "usar-aqui-pt.html"}
 LOCALE = {"es": "es_ES", "en": "en_US", "pt": "pt_PT"}
 BASE = "https://osintario.github.io/"
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -185,6 +186,7 @@ FS = {
     "nav_guide": ("Instalación segura", "Safe install", "Instalação segura"),
     "nav_plans": ("Lite y Pro", "Lite & Pro", "Lite e Pro"),
     "nav_lab": ("🧪 Laboratorio", "🧪 Lab", "🧪 Laboratório"),
+    "nav_use": ("▶ Usar aquí", "▶ Use here", "▶ Usar aqui"),
     "l_goal": ("Meta de la comunidad", "Community goal", "Meta da comunidade"),
     "nav_star": ("⭐ Apoyar", "⭐ Support", "⭐ Apoiar"),
     "start_tag": ("Empieza aquí", "Start here", "Comece aqui"),
@@ -246,7 +248,7 @@ def f(key, lang):
 
 def nav_links(lang, home_page=False):
     pre = "" if home_page else HOME[lang]
-    return (f'<a href="{pre}#directorio">{s("nav_dir", lang)}</a><a href="{GUIDEP[lang]}">{f("nav_guide", lang)}</a><a href="{LABP[lang]}">{f("nav_lab", lang)}</a>'
+    return (f'<a href="{pre}#directorio">{s("nav_dir", lang)}</a><a href="{GUIDEP[lang]}">{f("nav_guide", lang)}</a><a href="{LABP[lang]}">{f("nav_lab", lang)}</a><a href="{EMBEDP[lang]}">{f("nav_use", lang)}</a>'
             f'<a href="{pre}#pro">{f("nav_plans", lang)}</a><a class="opt" href="{pre}#metodo">{s("nav_met", lang)}</a>'
             f'<a class="opt" href="{pre}#sobre">{s("nav_about", lang)}</a><a href="{STARP[lang]}">{f("nav_star", lang)}</a>')
 
@@ -1049,6 +1051,62 @@ def lab(lang):
 """
 
 
+EB = {
+    "title": ("Usar aquí: herramientas OSINT sin salir de OSINTario", "Use here: OSINT tools without leaving OSINTario", "Usar aqui: ferramentas OSINT sem sair do OSINTario"),
+    "desc": ("Abre dentro de OSINTario las herramientas web del directorio que lo permiten: CyberChef, crt.sh, Wayback Machine, mapas, Street View y más. Solo se cargan cuando las pides.",
+             "Open the directory's web tools that allow it right inside OSINTario: CyberChef, crt.sh, Wayback Machine, maps, street-level imagery and more. They only load when you ask.",
+             "Abra dentro do OSINTario as ferramentas web do diretório que permitem isso: CyberChef, crt.sh, Wayback Machine, mapas, imagens de rua e mais. Só carregam quando você pede."),
+    "lede": ("Algunas herramientas del directorio se pueden usar acá mismo, en un recuadro, sin abrir otra pestaña. Elige una: primero ves qué es y adónde van tus datos, y recién cuando pulsas «Cargar aquí» se abre el sitio oficial. Son <b id=\"emb-count\">{n}</b> por ahora.",
+             "Some directory tools can be used right here, in a frame, without opening another tab. Pick one: first you see what it is and where your data goes, and only when you press “Load here” does the official site open. There are <b id=\"emb-count\">{n}</b> for now.",
+             "Algumas ferramentas do diretório podem ser usadas aqui mesmo, num quadro, sem abrir outra aba. Escolha uma: primeiro você vê o que é e para onde vão seus dados, e só quando aperta «Carregar aqui» o site oficial abre. São <b id=\"emb-count\">{n}</b> por enquanto."),
+    "why_h": ("¿Por qué no están todas?", "Why aren't they all here?", "Por que não estão todas?"),
+    "why": ("Cada sitio decide si se deja mostrar dentro de otra página. Muchos lo bloquean (por ejemplo WhatsMyName, Ahmia, Mapillary, NASA FIRMS, ExoneraTor o Argos Atlas) y ahí solo podemos enlazarlos. Revisamos la lista en cada actualización. Las herramientas que no tienen web (las de línea de comandos) se usan instalándolas: mira la guía de instalación segura o el laboratorio.",
+            "Each site decides whether it can be shown inside another page. Many block it (for example WhatsMyName, Ahmia, Mapillary, NASA FIRMS, ExoneraTor or Argos Atlas), so we can only link them. We recheck the list at every update. Tools without a website (command-line ones) are used by installing them: see the safe installation guide or the lab.",
+            "Cada site decide se pode ser exibido dentro de outra página. Muitos bloqueiam (por exemplo WhatsMyName, Ahmia, Mapillary, NASA FIRMS, ExoneraTor ou Argos Atlas), e aí só podemos colocar o link. Revisamos a lista a cada atualização. Ferramentas sem site (as de linha de comando) são usadas instalando-as: veja o guia de instalação segura ou o laboratório."),
+    "pick": ("Elige una herramienta de la lista.", "Pick a tool from the list.", "Escolha uma ferramenta da lista."),
+    "nojs": ("Esta página necesita JavaScript para mostrar la lista.", "This page needs JavaScript to show the list.", "Esta página precisa de JavaScript para mostrar a lista."),
+}
+
+
+def embed_list():
+    src = open("directory.js", encoding="utf-8").read()
+    emb = json.loads(re.search(r"const EMBED = (\{[\s\S]*?\n\});", src).group(1))
+    names = set(json.loads('"' + m + '"') for m in re.findall(r'^\["[a-z]+","((?:[^"\\]|\\.)*)"', src, re.M))
+    for n, u in emb.items():
+        if n not in names:
+            raise SystemExit(f"EMBED: '{n}' no está en TOOLS")
+        if not u.startswith("https://"):
+            raise SystemExit(f"EMBED: '{n}' debe usar https")
+    return emb
+
+
+def embed(lang):
+    i = LANGS.index(lang)
+    t = lambda k: EB[k][i]
+    emb = embed_list()
+    origins = sorted({"/".join(u.split("/")[:3]) for u in emb.values()})
+    csp = ("default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; "
+           "frame-src " + " ".join(origins) + "; base-uri 'none'; form-action 'none'")
+    h = head(lang, t("title"), t("desc"), EMBEDP[lang], EMBEDP, csp, "home.css")
+    h += '<script src="directory.js" defer></script><script src="embed.js" defer></script>\n</head>\n<body>\n'
+    h += header(lang, nav_links(lang), TOOLSP[lang], "Multi-OSINT Lite", EMBEDP)
+    return h + f"""<main id="main"><section><div class="wrap guide emb">
+  <span class="tag">▶ OSINTario</span>
+  <h1>{t("title").split(":")[0]}</h1>
+  <p class="lede">{t("lede").format(n=len(emb))}</p>
+  <noscript><p class="note">{t("nojs")}</p></noscript>
+  <div id="emb-list" class="emb-list"></div>
+  <div id="emb-panel" class="gtype emb-panel"><p class="note">{t("pick")}</p></div>
+  <h2>{t("why_h")}</h2>
+  <p>{t("why")} <a href="{GUIDEP[lang]}">{f("nav_guide", lang)}</a> · <a href="{LABP[lang]}">{f("nav_lab", lang)}</a></p>
+  <p class="ethics" role="note"><span aria-hidden="true">⚖️</span> <span>{s("ethics", lang)}</span></p>
+</div></section></main>
+<footer><div class="wrap"><div>{s("foot", lang)}</div><div>OSINTario · Federico Dosio</div></div></footer>
+</body>
+</html>
+"""
+
+
 def dirlinks():
     """Genera dirlinks.js para Multi-OSINT Lite a partir de TOOLS y LAUNCH de directory.js."""
     src = open("directory.js", encoding="utf-8").read()
@@ -1070,7 +1128,11 @@ def dirlinks():
         if name not in descs:
             raise SystemExit(f"LOCKED: '{name}' no está en TOOLS")
         lk.append([name, goal, tab, descs[name]])
-    open("dirlinks.js", "w", encoding="utf-8").write("/* Generado por build.py desde directory.js (LAUNCH y LOCKED). No editar a mano. */\nconst DIRLINKS = " + json.dumps(out, ensure_ascii=False) + ";\nconst DIRLOCKED = " + json.dumps(lk, ensure_ascii=False) + ";\n")
+    emb = {}
+    for name, u in embed_list().items():
+        if rows.get(name, ("no",))[0] != "no":
+            emb[u.split("/")[2]] = "t-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    open("dirlinks.js", "w", encoding="utf-8").write("/* Generado por build.py desde directory.js (LAUNCH, LOCKED y EMBED). No editar a mano. */\nconst DIRLINKS = " + json.dumps(out, ensure_ascii=False) + ";\nconst DIRLOCKED = " + json.dumps(lk, ensure_ascii=False) + ";\nconst DIREMBED = " + json.dumps(emb, ensure_ascii=False) + ";\n")
     return len(out)
 
 
@@ -1082,14 +1144,15 @@ if __name__ == "__main__":
         open(GUIDEP[lang], "w", encoding="utf-8").write(guide(lang))
         open(EVALP[lang], "w", encoding="utf-8").write(review(lang))
         open(LABP[lang], "w", encoding="utf-8").write(lab(lang))
+        open(EMBEDP[lang], "w", encoding="utf-8").write(embed(lang))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for pages in (HOME, TOOLSP, STARP, GUIDEP, EVALP, LABP):
+    for pages in (HOME, TOOLSP, STARP, GUIDEP, EVALP, LABP, EMBEDP):
         for l in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}{pages[x]}"/>' for x in LANGS)
             sm.append(f"  <url><loc>{BASE}{pages[l]}</loc>{alts}</url>")
     sm.append("</urlset>")
     open("sitemap.xml", "w").write("\n".join(sm) + "\n")
-    print("OK: 18 páginas y sitemap")
+    print("OK: 21 páginas y sitemap")
     print(f"dirlinks.js: {dirlinks()} herramientas del directorio con atajo")
 
 
@@ -1132,7 +1195,7 @@ def readme():
         out.append("")
     out += ["## Uso responsable", "", "Investigar a una persona requiere una finalidad lícita y respetar el RGPD y la ley de protección de datos de tu país. Este directorio enlaza a servicios de terceros sin afiliación, salvo las herramientas marcadas 🤝 Patrocinada en el sitio.", "",
             "## 🤝 Herramientas patrocinadas", "", "Los proveedores pueden patrocinar su herramienta: nos dan acceso de prueba, la evaluamos con casos reales y publicamos lo que obtuvimos, bueno o malo, sin revisión previa del proveedor; a cambio pedimos que compartan nuestra evaluación. El patrocinio no cambia los criterios de inclusión ni el estado de la ficha, y las fichas llevan la etiqueta 🤝 Patrocinada. Reglas completas: [osintario.github.io/#patrocinadas](" + BASE + "#patrocinadas). Formato de evaluación: [evaluación de ejemplo con ExifTool](" + BASE + "evaluacion-ejemplo.html).", "",
-            "## Cómo se actualiza", "", "El contenido vive en `directory.js` (una fila por herramienta, con descripción en ES/EN/PT). `python3 build.py` regenera las 18 páginas, `dirlinks.js`, el sitemap y este README.", "",
+            "## Cómo se actualiza", "", "El contenido vive en `directory.js` (una fila por herramienta, con descripción en ES/EN/PT). `python3 build.py` regenera las 21 páginas, `dirlinks.js`, el sitemap y este README.", "",
             "## Licencia", "", "Contenido bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."]
     open("README.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
 

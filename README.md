@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 269 · **Última revisión:** 2026-12-04
+**Herramientas:** 293 · **Última revisión:** 2026-12-05
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -41,6 +41,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Public APIs](https://github.com/public-apis/public-apis) | Lista enorme de APIs gratuitas por tema; la sección de seguridad sirve para armar consultas propias (dispositivos expuestos, CVE, riesgo de email, dominios). | ✅ Activa | libre |  |
 | [OSINT Journo: listas por país](https://github.com/Ghongha007?tab=repositories) | Registros públicos y datos abiertos de India, China y Rusia (empresas, tribunales, gasto público, sanciones), con fecha de verificación de cada enlace. Excluye búsquedas de personas. Muy nuevas (nov-2026). | ✅ Activa | libre |  |
 | [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) | Guía de Bellingcat con cientos de herramientas explicadas por tipo de investigación, con instrucciones, costo y limitaciones de cada una. | ✅ Activa | libre |  |
+| [IntelTechniques Search Tools](https://inteltechniques.com/tools/) | Buscadores de Michael Bazzell para 25 tipos de dato (email, alias, teléfono, dominio, vehículos, cripto, brechas…). Las consultas se arman en tu navegador. Gratis; algunas fuentes pueden no responder. | ✅ Activa | libre |  |
 
 ## Infraestructura
 
@@ -59,6 +60,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [IVRE](https://github.com/ivre/ivre) | Framework propio de reconocimiento de red, tipo Shodan autoalojado: importa escaneos (Nmap, Masscan, Zeek) y datos pasivos para buscarlos. GPL-3.0. | ✅ Activa | libre | 🧪 Docker |
 | [FullHunt](https://fullhunt.io) | Superficie de ataque expuesta de un dominio: subdominios, puertos y tecnologías. Búsquedas gratis limitadas con registro. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [ONYPHE](https://www.onyphe.io) | Motor de búsqueda de equipos y servicios expuestos en Internet, con datos de amenazas. Plan gratuito limitado con registro. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [Criminal IP](https://www.criminalip.io) | Buscador de activos expuestos y reputación de IP y dominios (alternativa a Shodan, de AI Spera, Corea del Sur). Gratis con cuenta y límite diario; planes pagos. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [Google Hacking Database (GHDB)](https://www.exploit-db.com/google-hacking-database) | Base de Exploit-DB con miles de Google dorks clasificados (archivos expuestos, paneles de acceso, mensajes de error). Ideal para aprender a buscar con operadores. Úsalos solo para revisar exposición propia o con autorización. | ✅ Activa | libre |  |
 
 ## Dominios y DNS
 
@@ -76,6 +79,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Netcraft Site Report](https://sitereport.netcraft.com) | Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro. | ✅ Activa | libre |  |
 | [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) | Reconocimiento web todo en uno. | ✅ Activa | libre | 🧪 Python |
 | [ICANN Lookup](https://lookup.icann.org) | Buscador oficial de ICANN para datos de registro (RDAP) de dominios, IP y ASN: registrador, fechas, estado y contactos cuando son públicos. | ✅ Activa | libre |  |
+| [Photon](https://github.com/s0md3v/Photon) | Crawler rápido para OSINT: recorre un sitio y extrae URLs, emails, cuentas de redes, archivos, subdominios y posibles claves. GPL-3.0. Solo en sitios propios o con permiso. | ✅ Activa | libre | 🧪 Python |
 
 ## Amenazas
 
@@ -170,6 +174,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Clearview AI | Reconocimiento facial. Incompatible con el RGPD en la UE. | ❌ Descartada | 💳 pago |  |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Descarga video y audio de miles de sitios (YouTube, X, TikTok…) para preservar evidencia antes de que la borren. Respeta derechos de autor y términos de uso. | ✅ Activa | libre | 🧪 Python |
 | [Reverse Video Search (MaxIntel)](https://maxintel.org/video-reverse-search.html) | Extrae fotogramas clave de un video, lee el texto en pantalla (OCR) y los lleva a la búsqueda inversa de imágenes; también ubica una captura dentro del video. Todo corre en tu navegador, sin subir el archivo. | ✅ Activa | libre |  |
+| [FaceFusion](https://github.com/facefusion/facefusion) | Plataforma de intercambio de caras y sincronización de labios (deepfakes), con filtro de contenido sexual. Licencia OpenRAIL-AS. Sirve para entender cómo se fabrican y probar detectores con material propio. Crear deepfakes de otra persona sin su consentimiento puede ser delito. | ⚠️ Con precaución | libre | 🧪 Python |
 
 ## GEOINT y transporte
 
@@ -195,6 +200,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Lookmap (Apple Look Around)](https://lookmap.skzk.dev/) | Mapa web que muestra las panorámicas de Apple Look Around desde cualquier navegador, útil donde Apple tiene imágenes más nuevas que Google. MIT; usa una API no oficial de Apple, puede dejar de funcionar. | ✅ Activa | libre |  |
 | [Pano Date Resolver](https://pano-date.emily.bz/) | Calcula la fecha y hora exacta (±2 s) en que se tomó una panorámica de Google Street View a partir de su URL completa. Gratis; código abierto sin licencia declarada. | ✅ Activa | libre |  |
 | [Argos Atlas](https://argosatlas.com) | Mapa en vivo con más de 200.000 cámaras públicas (tráfico, turismo) junto a vuelos, barcos, sucesos e infraestructura. Sirve para verificar lugares y eventos; no lo uses para vigilar personas. Plan pago para funciones avanzadas; el sitio no permite verlo embebido en otras páginas. | ✅ Activa | 💳 pago |  |
+| [GDELT Project](https://www.gdeltproject.org) | Monitorea noticias de todo el mundo en más de 100 idiomas: eventos, temas, actores y tono por país, actualizado cada 15 minutos. Datos abiertos y herramientas de análisis gratuitas. | ✅ Activa | libre |  |
+| [VesselFinder](https://www.vesselfinder.com) | Posición de buques en tiempo real por AIS, con datos del barco y puertos. El historial y las funciones avanzadas son pagas. | ✅ Activa | 💳 pago |  |
 
 ## Telegram
 
@@ -211,6 +218,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Telegram Tracker](https://github.com/estebanpdl/telegram-tracker) | Descarga canales públicos de Telegram y arma un dataset de mensajes y un grafo de reenvíos entre canales (Gephi). Apache 2.0; necesita cuenta y API de Telegram. | ✅ Activa | 🔑 registro | 🧪 Python |
 | [TgWitness](https://github.com/phishdestroy/TgWitness) | Captura historiales de Telegram, registra ediciones y borrados que observa y genera un informe verificable para usar como evidencia. MIT, proyecto nuevo (v1.0, nov-2026); tiene una demo con un caso ficticio. | ✅ Activa | 🔑 registro | 🧪 instalador oficial |
 | [Wayback Machine: colección Telegram](https://web.archive.org/collection-search/telegram/) | Búsqueda en las capturas de canales de Telegram que guardó Internet Archive: sirve para ver mensajes de canales borrados o editados. | ✅ Activa | libre |  |
+| [Telepathy](https://github.com/jordanwildon/Telepathy) | "Navaja suiza" de Telegram de Jordan Wildon: archiva chats públicos, reenvíos, medios y respuestas, y analiza quién publica más. MIT. Su README avisa que ya no se mantiene. Las listas de miembros y la búsqueda por ubicación son datos personales: solo con base legal (RGPD). | ⚠️ Con precaución | 🔑 registro | 🧪 Python |
+| [Telegram MCP](https://github.com/chigwell/telegram-mcp) | Servidor MCP (Telethon) que deja a Claude u otro cliente de IA leer chats, buscar mensajes y también enviar y administrar grupos desde tu cuenta. Apache 2.0, muy activo. Usa una cuenta de investigación y su lista de chats permitidos: la IA actúa con tu identidad. | ⚠️ Con precaución | 🔑 registro | 🧪 Python |
 
 ## Redes sociales
 
@@ -233,6 +242,13 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [CourtListener](https://www.courtlistener.com) | Expedientes judiciales de EE. UU. | ✅ Activa | libre |  |
 | [Lacis](https://github.com/c4seus/lacis) | Mapea empresas francesas, sus directivos y domicilios en un grafo con fuente (SIRENE, RNE, BODACC) y marca señales como domiciliación masiva o empresas fénix. App de escritorio, GPL-3.0, interfaz en francés; versión 0.y, muy nueva. | ✅ Activa | libre | 🧪 instalador oficial |
 | [Metagoofil](https://github.com/opsdisk/metagoofil) | Busca documentos públicos de una organización (PDF, DOC, XLS) y extrae sus metadatos: autores, usuarios y software. GPL-3.0. | ✅ Activa | libre | 🧪 Python |
+| [BORME (España)](https://www.boe.es/diario_borme/) | Boletín Oficial del Registro Mercantil: constituciones, nombramientos, ceses y disoluciones de sociedades españolas, con búsqueda por fecha y sección. Gratis. | ✅ Activa | libre |  |
+| [Boletín Oficial (Argentina, 2.ª sección)](https://www.boletinoficial.gob.ar/seccion/segunda) | Segunda sección del Boletín Oficial de la República Argentina: constitución de sociedades, cambios de autoridades, edictos y convocatorias. Búsqueda avanzada y ediciones anteriores. Gratis. | ✅ Activa | libre |  |
+| [Portal da Justiça: publicações (Portugal)](https://publicacoes.mj.pt) | Publicaciones oficiales de actos de empresas portuguesas (constituciones, cambios de estatutos, órganos sociales) del Ministerio de Justicia. Gratis. | ✅ Activa | libre |  |
+| [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) | Base del Consorcio Internacional de Periodistas de Investigación con más de 810.000 sociedades offshore de los Panama, Paradise y Pandora Papers, con sus directivos, intermediarios y domicilios. Gratis. Que alguien figure no prueba que haya hecho algo ilegal. | ✅ Activa | libre |  |
+| [OCCRP Aleph Pro](https://aleph.occrp.org/) | Archivo de OCCRP con registros públicos de más de 200 fuentes, bases de datos y filtraciones para seguir el dinero. Desde 2025 el acceso se pide con un formulario y se aprueba caso por caso (periodistas e investigadores). | ✅ Activa | 🔑 registro |  |
+| [GLEIF LEI Search](https://search.gleif.org/) | Buscador oficial de los códigos LEI: identifica entidades legales de todo el mundo, su domicilio y quién es su matriz directa y última. Datos abiertos, gratis y sin registro. | ✅ Activa | libre |  |
+| [Companies House (Reino Unido)](https://find-and-update.company-information.service.gov.uk/) | Registro oficial de empresas del Reino Unido: directivos, accionistas con control significativo, cuentas presentadas e historial. Gratis y sin registro. | ✅ Activa | libre |  |
 
 ## Dark web
 
@@ -327,6 +343,9 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [DarkFly-Tool](https://github.com/Ranginang67/DarkFly-Tool) | Menú de Termux que instala 500+ herramientas. Abandonado desde 2019 (Python 2), con código ofuscado que no se puede revisar y 7 herramientas de spam de SMS. No recomendado. | ⚠️ Con precaución | libre |  |
 | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Escáner de Tencent Zhuque Lab para infraestructura de IA: detecta Ollama, vLLM, n8n o ComfyUI expuestos con CVE conocidas, audita servidores MCP y skills de agentes y prueba modelos contra jailbreaks. Apache 2.0. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 Docker |
 | [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) | Colección de 150+ herramientas y técnicas de red team ordenadas por fase (reconocimiento, acceso inicial, persistencia, movimiento lateral…); es la pareja ofensiva de BlueTeam-Tools. Sin licencia declarada. Para estudiar y para laboratorios autorizados. | ⚠️ Con precaución | libre |  |
+| [WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) | Colección de herramientas de hacking web por categoría y plataforma (recon, fuzzing, proxies, XSS…), de hahwul. MIT. Muchas son ofensivas: solo en sistemas propios o con autorización escrita. | ✅ Activa | libre |  |
+| [hackingtool](https://github.com/Z4nzu/hackingtool) | Menú que instala y lanza cientos de herramientas de terceros, incluidas de phishing, DDoS, payloads y post-explotación. MIT, 80.000+ ★. La v2 verifica sumas en parte, pero aún ejecuta instaladores con sudo (y algún curl | sudo sh): solo en una VM descartable. | ⚠️ Con precaución | libre | 🧪 solo en VM |
+| [Deep Eye](https://github.com/zakirkun/deep-eye) | Escáner de vulnerabilidades web que usa varios proveedores de IA para generar payloads y filtrar falsos positivos (50+ chequeos, informes estilo bug bounty, detección de CAPTCHA). Licencia MIT declarada en el README. Solo en sistemas propios o con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 
 ## Frameworks, IA y automatización
 
@@ -356,6 +375,9 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Strix](https://github.com/usestrix/strix) | Agentes de IA que hacen pentesting de apps y APIs y validan lo que encuentran con pruebas de concepto (Apache 2.0). El alcance lo controla el propio agente. Solo en sistemas propios y dentro de una VM. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Sistema de agentes de IA que ejecuta pentests completos con herramientas de Kali en Docker (MIT + EULA). Corre como root con acceso al Docker del equipo. Solo en una VM dedicada y con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 | [BBOT](https://github.com/blacklanternsecurity/bbot) | Framework de reconocimiento de Black Lantern Security: subdominios, puertos, tecnologías, nubes y correos de un objetivo con cientos de módulos. AGPL-3.0. Los módulos activos escanean: solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 Python |
+| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 85 skills de Claude Code para bug bounty y red team externo (recon, RCE, nube, cadena de suministro), con recetas de ataque reales. MIT, del mismo autor que Claude-OSINT. Código de terceros: revísalo, y úsalo solo dentro de un alcance autorizado. | ⚠️ Con precaución | libre |  |
+| [PentestGPT](https://github.com/GreyDGL/PentestGPT) | Agente de pentesting con modelos de lenguaje, pensado para CTF y laboratorios como Hack The Box. MIT. Envía telemetría anónima a Langfuse por defecto: se apaga con --no-telemetry. Necesita una clave de IA (paga) o un modelo local. Solo en laboratorios o con autorización. | ⚠️ Con precaución | 💳 pago | 🧪 Docker |
+| [Shuffle](https://github.com/Shuffle/Shuffle) | Plataforma abierta de automatización de seguridad (SOAR): flujos que conectan alertas, enriquecimiento de IOCs y respuestas entre cientos de apps. AGPL-3.0, autoalojable con Docker; versión en la nube con plan gratis. | ✅ Activa | libre | 🧪 Docker |
 
 ## Aprender y practicar (gratis)
 
@@ -393,6 +415,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Truecaller](https://www.truecaller.com) | Identificador de llamadas que muestra el nombre de casi cualquier número porque sus usuarios suben su agenda de contactos. Para quitar tu número: truecaller.com/unlisting. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
 | [Sync.ME](https://sync.me) | Identificador de llamadas que arma nombre y foto a partir de agendas y redes de sus usuarios. Para borrar tu información: sync.me/optout. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro |  |
 | [Revealer.US](https://revealer.us) | Busca un alias o email en más de 1.000 sitios y lo cruza con brechas y registros de infostealers; también ofrece búsqueda de personas. Plan gratis limitado y planes pagos. Baja en revealer.us/opt-out. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [LeakCheck](https://leakcheck.io) | Buscador de brechas y stealer logs por email, alias o teléfono: muestra contraseñas, nombres, fecha de nacimiento, domicilio y los sitios donde se capturaron las credenciales. Empresa registrada en Inglaterra (UK GDPR). Gratis limitado y planes pagos. Baja: leakcheck.io/faq-removal. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [Getcontact](https://www.getcontact.com) | App de identificación de llamadas que muestra cómo tienen agendado un número otras personas (sus "etiquetas"), porque los usuarios suben su agenda. Funciones premium pagas. Para gestionar o borrar tu perfil: getcontact.com/es/manage. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 
 ## Uso responsable
 
@@ -404,7 +428,7 @@ Los proveedores pueden patrocinar su herramienta: nos dan acceso de prueba, la e
 
 ## Cómo se actualiza
 
-El contenido vive en `directory.js` (una fila por herramienta, con descripción en ES/EN/PT). `python3 build.py` regenera las 18 páginas, `dirlinks.js`, el sitemap y este README.
+El contenido vive en `directory.js` (una fila por herramienta, con descripción en ES/EN/PT). `python3 build.py` regenera las 21 páginas, `dirlinks.js`, el sitemap y este README.
 
 ## Licencia
 
