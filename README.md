@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 293 · **Última revisión:** 2026-12-05
+**Herramientas:** 298 · **Última revisión:** 2026-12-07
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -61,6 +61,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [FullHunt](https://fullhunt.io) | Superficie de ataque expuesta de un dominio: subdominios, puertos y tecnologías. Búsquedas gratis limitadas con registro. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [ONYPHE](https://www.onyphe.io) | Motor de búsqueda de equipos y servicios expuestos en Internet, con datos de amenazas. Plan gratuito limitado con registro. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [Criminal IP](https://www.criminalip.io) | Buscador de activos expuestos y reputación de IP y dominios (alternativa a Shodan, de AI Spera, Corea del Sur). Gratis con cuenta y límite diario; planes pagos. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [BOGON IP Score](https://bogon.com/tools/ip-score) | Revisa una IP contra listas públicas (abuso, proxies y VPN, Tor, nubes, spam…) y muestra la fuente y la fecha de cada lista. Gratis, sin cuenta. Proyecto independiente desde Islandia, sin razón social publicada; según su política, sus registros de diagnóstico guardan la IP de quien consulta hasta 90 días. | ✅ Activa | libre |  |
 | [Google Hacking Database (GHDB)](https://www.exploit-db.com/google-hacking-database) | Base de Exploit-DB con miles de Google dorks clasificados (archivos expuestos, paneles de acceso, mensajes de error). Ideal para aprender a buscar con operadores. Úsalos solo para revisar exposición propia o con autorización. | ✅ Activa | libre |  |
 
 ## Dominios y DNS
@@ -134,6 +135,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Snoop](https://github.com/snooppr/snoop) | Busca un alias en miles de sitios, fuerte en webs rusas y de la CEI. Licencia propietaria: solo uso personal; la versión gratis trae unas 15 veces menos sitios y la completa es paga. | 🟡 Con límites | 💳 pago | 🧪 Python |
 | [WhatsMyName](https://whatsmyname.app) | Dataset de sitios para buscar usuarios. Archivado en nov-2026: ya no se actualiza. | 🟡 Con límites | libre |  |
 | [Holehe](https://github.com/megadose/holehe) | Qué sitios tienen registrado un email. Sin mantenimiento desde 2024. | 🟡 Con límites | libre | 🧪 Python |
+| [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) | Dice si un email o dominio es de correo temporal (lista comunitaria disposable-email-domains) y consulta sus servidores MX. Gratis, sin cuenta, con límite por visitante; según su política no guarda lo consultado. Operador: Oddbench (Alemania, sin razón social publicada). | ✅ Activa | libre |  |
 | [Hunter.io](https://hunter.io) | Emails corporativos asociados a un dominio. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) | Información pública sobre números de teléfono. | ✅ Activa | libre | 🧪 Go |
 | [Numint](https://github.com/whoamitang/numint) | Perfil de un teléfono: validez, tipo de línea, país y operador sin registro; con claves API gratuitas suma riesgo de fraude y si el número está en Instagram, Amazon y otros. Terminal, web local o Discord. MIT. | ✅ Activa | libre | 🧪 Python |
@@ -197,6 +199,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [MapIndex](https://mapindex.org/) | Buscador de más de 2,8 millones de mapas por ubicación o palabra clave, incluidos mapas históricos. | ✅ Activa | libre |  |
 | [Mapillary](https://www.mapillary.com/app/) | Fotos a nivel de calle de todo el mundo subidas por la comunidad, con fecha de captura; cubre zonas sin Google Street View. Gratis; la cuenta solo se pide para subir fotos. | ✅ Activa | libre |  |
 | [Panoramax](https://panoramax.fr/) | Alternativa abierta a Street View: fotos de campo (360° o no) federadas por OpenStreetMap Francia, IGN y municipios, con datos libres. Cobertura fuerte en Francia y Europa. | ✅ Activa | libre |  |
+| [Bellingcat OpenStreetMap Search](https://osm-search.bellingcat.com/) | Geolocaliza una foto por lo que se ve en ella: describes objetos y distancias (un edificio a 80 m de un parque) y busca en una zona de OpenStreetMap los lugares que encajan. Gratis para periodismo y educación; pide iniciar sesión. | ✅ Activa | 🔑 registro |  |
+| [Map Checking](https://www.mapchecking.com/) | Estima cuántas personas hay en una multitud: dibujas el área en el mapa y eliges la densidad. Útil para contrastar cifras de marchas y actos. Gratis, sin cuenta; el resultado es una estimación. | ✅ Activa | libre |  |
 | [Lookmap (Apple Look Around)](https://lookmap.skzk.dev/) | Mapa web que muestra las panorámicas de Apple Look Around desde cualquier navegador, útil donde Apple tiene imágenes más nuevas que Google. MIT; usa una API no oficial de Apple, puede dejar de funcionar. | ✅ Activa | libre |  |
 | [Pano Date Resolver](https://pano-date.emily.bz/) | Calcula la fecha y hora exacta (±2 s) en que se tomó una panorámica de Google Street View a partir de su URL completa. Gratis; código abierto sin licencia declarada. | ✅ Activa | libre |  |
 | [Argos Atlas](https://argosatlas.com) | Mapa en vivo con más de 200.000 cámaras públicas (tráfico, turismo) junto a vuelos, barcos, sucesos e infraestructura. Sirve para verificar lugares y eventos; no lo uses para vigilar personas. Plan pago para funciones avanzadas; el sitio no permite verlo embebido en otras páginas. | ✅ Activa | 💳 pago |  |
@@ -354,6 +358,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [X-osint](https://github.com/TermuxHackz/X-osint) | Framework de terminal (Linux/Termux) con 17 módulos: IP, email, teléfono, subdominios, CVE, metadatos, infostealers. El instalador pide sudo: revísalo y úsalo en una VM. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Reconocimiento automatizado con más de 200 módulos. Sin cambios desde nov-2023: algunos módulos fallan. | 🟡 Con límites | libre | 🧪 Python |
 | [OSINT Toolkit (ayxkaddd)](https://github.com/ayxkaddd/Osint-ToolKit) | Espacio de trabajo web autoalojado para investigaciones: alias en ~700 sitios, email, teléfono, dominio, IP y Telegram, guardados por caso con grafo, línea de tiempo y pivotes. MIT; algunos módulos piden claves API. | ✅ Activa | libre | 🧪 Python |
+| [Osintracker](https://www.osintracker.com/) | Grafo de investigación en el navegador: entidades (personas, emails, teléfonos, sitios…) y relaciones con fecha, fuente y notas, separando lo comprobado de lo inferido. Gratis, sin cuenta, en inglés y francés; los datos quedan en tu navegador (haz copias). De Mandaura, consultora francesa; Consensus OSINT exporta a él. | ✅ Activa | libre |  |
 | [SlopTotal](https://github.com/pablocaeg/sloptotal) | «VirusTotal del texto con IA»: 23 detectores abiertos puntúan si un texto, PDF o página fue escrito por IA, con el voto de cada motor. MIT; se instala con Docker y corre en tu equipo. Es un indicio, no una prueba. | ✅ Activa | libre | 🧪 Docker |
 | [Google Pinpoint](https://journaliststudio.google.com/pinpoint/about) | Herramienta de Google Journalist Studio para buscar y analizar miles de documentos, PDF manuscritos, audios y correos (OCR, transcripción, entidades). Gratis con cuenta de Google; los archivos quedan en la nube de Google: no subas datos sensibles de un caso. | ✅ Activa | 🔑 registro |  |
 | [Recon-ng](https://github.com/lanmaster53/recon-ng) | Framework modular de reconocimiento. | ✅ Activa | libre | 🧪 Python |
