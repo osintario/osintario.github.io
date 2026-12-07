@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 298 · **Última revisión:** 2026-12-07
+**Herramientas:** 310 · **Última revisión:** 2026-12-07
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -63,6 +63,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Criminal IP](https://www.criminalip.io) | Buscador de activos expuestos y reputación de IP y dominios (alternativa a Shodan, de AI Spera, Corea del Sur). Gratis con cuenta y límite diario; planes pagos. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [BOGON IP Score](https://bogon.com/tools/ip-score) | Revisa una IP contra listas públicas (abuso, proxies y VPN, Tor, nubes, spam…) y muestra la fuente y la fecha de cada lista. Gratis, sin cuenta. Proyecto independiente desde Islandia, sin razón social publicada; según su política, sus registros de diagnóstico guardan la IP de quien consulta hasta 90 días. | ✅ Activa | libre |  |
 | [Google Hacking Database (GHDB)](https://www.exploit-db.com/google-hacking-database) | Base de Exploit-DB con miles de Google dorks clasificados (archivos expuestos, paneles de acceso, mensajes de error). Ideal para aprender a buscar con operadores. Úsalos solo para revisar exposición propia o con autorización. | ✅ Activa | libre |  |
+| [Dorks Eye](https://github.com/BullsEye0/dorks-eye) | Script en Python que lanza Google dorks y junta los resultados (archivos expuestos, paneles, páginas vulnerables). AGPL-3.0, activo. Úsalo solo para revisar exposición propia o con autorización; Google puede bloquear búsquedas automáticas. | ✅ Activa | libre | 🧪 Python |
 
 ## Dominios y DNS
 
@@ -78,6 +79,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Wayback Machine](https://web.archive.org) | Versiones archivadas de sitios web. | ✅ Activa | libre |  |
 | [Archive.today](https://archive.ph) | Archivo de páginas que a veces captura lo que Wayback no. | ✅ Activa | libre |  |
 | [Netcraft Site Report](https://sitereport.netcraft.com) | Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro. | ✅ Activa | libre |  |
+| [Web-Check](https://web-check.xyz/) | Analiza un sitio en una sola página: IP y ubicación del servidor, DNS, certificados, cabeceras de seguridad, puertos, tecnologías, historial en archivos y más de 40 chequeos. Gratis, sin cuenta; MIT y autoalojable con Docker. | ✅ Activa | libre |  |
 | [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) | Reconocimiento web todo en uno. | ✅ Activa | libre | 🧪 Python |
 | [ICANN Lookup](https://lookup.icann.org) | Buscador oficial de ICANN para datos de registro (RDAP) de dominios, IP y ASN: registrador, fechas, estado y contactos cuando son públicos. | ✅ Activa | libre |  |
 | [Photon](https://github.com/s0md3v/Photon) | Crawler rápido para OSINT: recorre un sitio y extrae URLs, emails, cuentas de redes, archivos, subdominios y posibles claves. GPL-3.0. Solo en sitios propios o con permiso. | ✅ Activa | libre | 🧪 Python |
@@ -136,6 +138,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [WhatsMyName](https://whatsmyname.app) | Dataset de sitios para buscar usuarios. Archivado en nov-2026: ya no se actualiza. | 🟡 Con límites | libre |  |
 | [Holehe](https://github.com/megadose/holehe) | Qué sitios tienen registrado un email. Sin mantenimiento desde 2024. | 🟡 Con límites | libre | 🧪 Python |
 | [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) | Dice si un email o dominio es de correo temporal (lista comunitaria disposable-email-domains) y consulta sus servidores MX. Gratis, sin cuenta, con límite por visitante; según su política no guarda lo consultado. Operador: Oddbench (Alemania, sin razón social publicada). | ✅ Activa | libre |  |
+| [MailAccess](https://github.com/KatrielMoses/MailAccess) | De un email a las cuentas registradas en 5.300+ plataformas (82 módulos), con cómo se encontró cada dato y su nivel de confianza; de un dominio, los emails públicos de la empresa. MIT, pip. La cuenta gratis limita las búsquedas y el plan Pro suma contactos de terceros. Solo con base legal (RGPD art. 6). | ⚠️ Con precaución | 🔑 registro 💳 pago | 🧪 Python |
 | [Hunter.io](https://hunter.io) | Emails corporativos asociados a un dominio. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) | Información pública sobre números de teléfono. | ✅ Activa | libre | 🧪 Go |
 | [Numint](https://github.com/whoamitang/numint) | Perfil de un teléfono: validez, tipo de línea, país y operador sin registro; con claves API gratuitas suma riesgo de fraude y si el número está en Instagram, Amazon y otros. Terminal, web local o Discord. MIT. | ✅ Activa | libre | 🧪 Python |
@@ -172,6 +175,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Hunchly](https://www.hunch.ly) | Captura y registro automático de la investigación. | 🟡 Con límites | 💳 pago |  |
 | [WebPreserver](https://webpreserver.com/) | Extensión que captura páginas y redes sociales completas como evidencia con fecha y metadatos, en lote. De pago. | ✅ Activa | 💳 pago |  |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Extensión que guarda una página web completa en un solo archivo HTML. Útil para preservar evidencia. | ✅ Activa | libre |  |
+| [Batchkeep](https://telamanus.com/batchkeep/) | Extensión de Chrome que baja en lote los PDF y archivos enlazados en una página, a una carpeta local, con informe JSON y hashes. Gratis para una página; Pro (pago único) une pestañas y guarda lotes. Desarrollador individual (Nueva York); código cerrado; dice no enviar telemetría. | ✅ Activa | 💳 pago |  |
 | [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | Archivo web propio: guarda URLs en HTML, PDF, captura y WARC en tu servidor. | ✅ Activa | libre | 🧪 Docker |
 | Clearview AI | Reconocimiento facial. Incompatible con el RGPD en la UE. | ❌ Descartada | 💳 pago |  |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Descarga video y audio de miles de sitios (YouTube, X, TikTok…) para preservar evidencia antes de que la borren. Respeta derechos de autor y términos de uso. | ✅ Activa | libre | 🧪 Python |
@@ -186,6 +190,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser/) | Imágenes satelitales con fecha y bandas. | ✅ Activa | 🔑 registro |  |
 | [Flightradar24](https://www.flightradar24.com) | Seguimiento de vuelos en tiempo real. | ✅ Activa | 💳 pago |  |
 | [ADS-B Exchange](https://globe.adsbexchange.com) | Vuelos sin filtrar, incluidos los bloqueados en otras plataformas. | ✅ Activa | libre |  |
+| [ADSB.lol](https://adsb.lol/) | Vuelos en vivo sin filtrar, de una red comunitaria de receptores; datos abiertos (ODbL) e historial descargable. Alternativa abierta a ADS-B Exchange. Gratis, sin cuenta. | ✅ Activa | libre |  |
 | [MarineTraffic](https://www.marinetraffic.com) | Posición de buques. | 🟡 Con límites | 💳 pago |  |
 | [ACLED](https://acleddata.com) | Datos de conflictos y protestas georreferenciados. | ✅ Activa | 🔑 registro |  |
 | [Violations Watch](https://violationswatch.org/) | Registro abierto y diario de presuntas violaciones de derechos humanos y derecho humanitario, con enlaces a las fuentes. Son pistas sin verificar, no hallazgos. | ✅ Activa | libre |  |
@@ -196,6 +201,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [WAQI (calidad del aire)](https://waqi.info/) | Calidad del aire en tiempo real de más de 10.000 estaciones del mundo. Sirve para contrastar humo, incendios o incidentes industriales. | ✅ Activa | libre |  |
 | [Ventusky](https://www.ventusky.com/) | Mapa meteorológico mundial con historial: viento, lluvia, nubes y temperatura por hora. Clave para verificar el clima de una foto o video. | ✅ Activa | libre |  |
 | [WorldCam (mapa de webcams)](https://worldcam.tv/map) | Mapa de cámaras públicas en vivo de lugares turísticos. Sirve para comparar un lugar con una imagen; no la uses para vigilar personas. | ✅ Activa | libre |  |
+| [Open Infrastructure Map](https://openinframap.org/) | Mapa de infraestructura de OpenStreetMap: líneas eléctricas, centrales, subestaciones, telecomunicaciones, oleoductos y agua. Sirve para geolocalizar y para entender una zona. Gratis, BSD-3. | ✅ Activa | libre |  |
+| [OSIRIS](https://github.com/simplifaisoul/osiris) | Tablero en vivo de vuelos, cámaras de tráfico públicas, sismos, zonas de conflicto y noticias en un solo mapa; MIT, autoalojable (Next.js) o demo en osirisai.live. Proyecto de 2026 que pide donaciones. Sirve para contexto; no lo uses para vigilar personas. | ✅ Activa | libre |  |
 | [MapIndex](https://mapindex.org/) | Buscador de más de 2,8 millones de mapas por ubicación o palabra clave, incluidos mapas históricos. | ✅ Activa | libre |  |
 | [Mapillary](https://www.mapillary.com/app/) | Fotos a nivel de calle de todo el mundo subidas por la comunidad, con fecha de captura; cubre zonas sin Google Street View. Gratis; la cuenta solo se pide para subir fotos. | ✅ Activa | libre |  |
 | [Panoramax](https://panoramax.fr/) | Alternativa abierta a Street View: fotos de campo (360° o no) federadas por OpenStreetMap Francia, IGN y municipios, con datos libres. Cobertura fuerte en Francia y Europa. | ✅ Activa | libre |  |
@@ -236,6 +243,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Open Measures](https://public.openmeasures.io) | Búsqueda pública y gráficos de tendencia en Telegram, Gab, 4chan, Bluesky, Truth Social, TikTok, VK, Rumble y otras redes alternativas. Gratis en su versión pública; plan profesional pago. | ✅ Activa | 💳 pago |  |
 | [Filmot](https://filmot.com) | Busca frases dentro de los subtítulos de YouTube (automáticos y manuales): más de 1.700 millones de transcripciones, con filtros por canal e idioma. Gratis; la cuenta solo suma notas y alertas. | ✅ Activa | libre |  |
 | [NetSoc OSINT](https://github.com/XDeadHackerX/NetSoc_OSINT) | Herramienta de consola para buscar perfiles públicos en redes sociales por alias. GPL-3.0; sin cambios desde sep-2023. | 🟡 Con límites | libre | 🧪 Python |
+| [Social Searcher](https://www.social-searcher.com/) | Busca menciones de una palabra, marca o alias en redes y la web, con filtros por red, tipo de publicación y sentimiento. Gratis con límite diario; planes pagos para alertas. | ✅ Activa | 💳 pago |  |
 
 ## Empresas y registros
 
@@ -316,6 +324,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Herramienta | Uso | Estado | Acceso | Instalación |
 |---|---|---|---|---|
 | [Kali Linux](https://www.kali.org/get-kali/) | Distribución Linux con cientos de herramientas de seguridad ya instaladas. La forma más simple de tener un laboratorio: descarga la imagen oficial para máquina virtual. | ✅ Activa | libre | 🧪 solo en VM |
+| [Kali NetHunter](https://www.kali.org/docs/nethunter/) | Kali Linux en Android: herramientas de pentesting en el teléfono (con root o sin root, según la edición). Incluye ataques Wi-Fi y HID. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 instalador oficial |
 | [Nmap](https://nmap.org/) | Descubre equipos, puertos abiertos y servicios en una red. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 instalador oficial |
 | [Naabu](https://github.com/projectdiscovery/naabu) | Escáner de puertos rápido en Go (ProjectDiscovery, MIT); su modo pasivo usa Shodan InternetDB sin tocar el objetivo. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre | 🧪 Go |
 | [Wireshark](https://www.wireshark.org/) | Captura y analiza tráfico de red paquete por paquete; también abre capturas (pcap) de un caso forense. | ✅ Activa | libre | 🧪 instalador oficial |
@@ -350,6 +359,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) | Colección de herramientas de hacking web por categoría y plataforma (recon, fuzzing, proxies, XSS…), de hahwul. MIT. Muchas son ofensivas: solo en sistemas propios o con autorización escrita. | ✅ Activa | libre |  |
 | [hackingtool](https://github.com/Z4nzu/hackingtool) | Menú que instala y lanza cientos de herramientas de terceros, incluidas de phishing, DDoS, payloads y post-explotación. MIT, 80.000+ ★. La v2 verifica sumas en parte, pero aún ejecuta instaladores con sudo (y algún curl | sudo sh): solo en una VM descartable. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [Deep Eye](https://github.com/zakirkun/deep-eye) | Escáner de vulnerabilidades web que usa varios proveedores de IA para generar payloads y filtrar falsos positivos (50+ chequeos, informes estilo bug bounty, detección de CAPTCHA). Licencia MIT declarada en el README. Solo en sistemas propios o con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
+| [Decepticon](https://github.com/PurpleAILAB/Decepticon) | Agente autónomo de red team (LangGraph) con sandbox de Kali en Docker, grafo de ataque en Neo4j y C2 Sliver; Apache 2.0. Ofensivo: instalador curl | bash, monta el socket de Docker y corre partes como root; telemetría opcional (apagada por defecto). Solo en una VM y con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 
 ## Frameworks, IA y automatización
 
@@ -359,6 +369,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Reconocimiento automatizado con más de 200 módulos. Sin cambios desde nov-2023: algunos módulos fallan. | 🟡 Con límites | libre | 🧪 Python |
 | [OSINT Toolkit (ayxkaddd)](https://github.com/ayxkaddd/Osint-ToolKit) | Espacio de trabajo web autoalojado para investigaciones: alias en ~700 sitios, email, teléfono, dominio, IP y Telegram, guardados por caso con grafo, línea de tiempo y pivotes. MIT; algunos módulos piden claves API. | ✅ Activa | libre | 🧪 Python |
 | [Osintracker](https://www.osintracker.com/) | Grafo de investigación en el navegador: entidades (personas, emails, teléfonos, sitios…) y relaciones con fecha, fuente y notas, separando lo comprobado de lo inferido. Gratis, sin cuenta, en inglés y francés; los datos quedan en tu navegador (haz copias). De Mandaura, consultora francesa; Consensus OSINT exporta a él. | ✅ Activa | libre |  |
+| [@agntn/archives](https://archives.agntn.dev/) | Biblioteca TypeScript y servidor MCP que consulta 13 archivos web (Wayback, Arquivo.pt, Common Crawl, Archive.today, Perma.cc…): lista capturas, lee el contenido original sin barra y compara dos versiones. MIT, proyecto chico. | ✅ Activa | libre |  |
+| [Horus](https://github.com/6abd/horus) | Asistente de investigación en consola (Python, GPL-3.0): consultas a APIs (Shodan, IP, cripto, redes Wi-Fi), compilación de datos y utilidades de VPN. Varias funciones piden claves API; algunas pagas. | ✅ Activa | libre | 🧪 Python |
 | [SlopTotal](https://github.com/pablocaeg/sloptotal) | «VirusTotal del texto con IA»: 23 detectores abiertos puntúan si un texto, PDF o página fue escrito por IA, con el voto de cada motor. MIT; se instala con Docker y corre en tu equipo. Es un indicio, no una prueba. | ✅ Activa | libre | 🧪 Docker |
 | [Google Pinpoint](https://journaliststudio.google.com/pinpoint/about) | Herramienta de Google Journalist Studio para buscar y analizar miles de documentos, PDF manuscritos, audios y correos (OCR, transcripción, entidades). Gratis con cuenta de Google; los archivos quedan en la nube de Google: no subas datos sensibles de un caso. | ✅ Activa | 🔑 registro |  |
 | [Recon-ng](https://github.com/lanmaster53/recon-ng) | Framework modular de reconocimiento. | ✅ Activa | libre | 🧪 Python |
