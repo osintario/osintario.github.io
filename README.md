@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 313 · **Última revisión:** 2026-12-09
+**Herramientas:** 314 · **Última revisión:** 2026-12-11
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -79,6 +79,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Wayback Machine](https://web.archive.org) | Versiones archivadas de sitios web. | ✅ Activa | libre |  |
 | [Archive.today](https://archive.ph) | Archivo de páginas que a veces captura lo que Wayback no. | ✅ Activa | libre |  |
 | [Netcraft Site Report](https://sitereport.netcraft.com) | Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro. | ✅ Activa | libre |  |
+| [ActiveDNS](https://activedns.net/) | Búsqueda DNS actual: subdominios de un dominio (comodín *.dominio), IP inversa por IP o rango CIDR, o todo lo visto en un ASN; exporta CSV y avisa por email cambios en una búsqueda guardada. Gratis, sin cuenta; proyecto de un desarrollador independiente, con API y SDK. Solo guarda registros vistos hace poco: no es histórico. | ✅ Activa | libre |  |
 | [Web-Check](https://web-check.xyz/) | Analiza un sitio en una sola página: IP y ubicación del servidor, DNS, certificados, cabeceras de seguridad, puertos, tecnologías, historial en archivos y más de 40 chequeos. Gratis, sin cuenta; MIT y autoalojable con Docker. | ✅ Activa | libre |  |
 | [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) | Reconocimiento web todo en uno. | ✅ Activa | libre | 🧪 Python |
 | [ICANN Lookup](https://lookup.icann.org) | Buscador oficial de ICANN para datos de registro (RDAP) de dominios, IP y ASN: registrador, fechas, estado y contactos cuando son públicos. | ✅ Activa | libre |  |

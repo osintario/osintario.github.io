@@ -5,7 +5,7 @@
    instalación (9.º campo, opcional): "py" Python · "go" Go · "docker" Docker · "vm" solo en máquina virtual · "app" instalador oficial
    (enlaza cada ficha con la guía de instalación segura)
    Para sumar una herramienta: agrega una fila y actualiza REVIEWED. */
-const REVIEWED = "2026-12-09";
+const REVIEWED = "2026-12-11";
 const CATS = {
   col: ["Colecciones", "Collections", "Coleções"],
   infra: ["Infraestructura", "Infrastructure", "Infraestrutura"],
@@ -67,6 +67,7 @@ const TOOLS = [
 ["dns","Wayback Machine","Versiones archivadas de sitios web.","Archived versions of websites.","Versões arquivadas de sites.","ok","https://web.archive.org",""],
 ["dns","Archive.today","Archivo de páginas que a veces captura lo que Wayback no.","Page archive that sometimes captures what Wayback misses.","Arquivo de páginas que às vezes captura o que o Wayback não pega.","ok","https://archive.ph",""],
 ["dns","Netcraft Site Report","Ficha de un sitio: hosting, IP y ASN, servidores DNS, registrador, fecha en que se vio por primera vez y tecnologías. Gratis, sin registro.","Site profile: hosting, IP and ASN, name servers, registrar, date first seen and technologies. Free, no sign-up.","Ficha de um site: hospedagem, IP e ASN, servidores DNS, registrador, data em que foi visto pela primeira vez e tecnologias. Grátis, sem cadastro.","ok","https://sitereport.netcraft.com",""],
+["dns","ActiveDNS","Búsqueda DNS actual: subdominios de un dominio (comodín *.dominio), IP inversa por IP o rango CIDR, o todo lo visto en un ASN; exporta CSV y avisa por email cambios en una búsqueda guardada. Gratis, sin cuenta; proyecto de un desarrollador independiente, con API y SDK. Solo guarda registros vistos hace poco: no es histórico.","Current DNS search: a domain's subdomains (wildcard *.domain), reverse IP by address or CIDR range, or everything seen in an ASN; CSV export and email alerts for changes on a saved search. Free, no account; run by an independent developer, with API and SDKs. Keeps only recently seen records: not a historical database.","Busca DNS atual: subdomínios de um domínio (curinga *.domínio), IP reverso por endereço ou faixa CIDR, ou tudo o que foi visto num ASN; exporta CSV e avisa por email mudanças numa busca salva. Grátis, sem conta; projeto de um desenvolvedor independente, com API e SDKs. Guarda só registros vistos recentemente: não é histórico.","ok","https://activedns.net/",""],
 ["dns","Web-Check","Analiza un sitio en una sola página: IP y ubicación del servidor, DNS, certificados, cabeceras de seguridad, puertos, tecnologías, historial en archivos y más de 40 chequeos. Gratis, sin cuenta; MIT y autoalojable con Docker.","Analyses a website on one page: server IP and location, DNS, certificates, security headers, ports, tech stack, archive history and 40+ more checks. Free, no account; MIT and self-hostable with Docker.","Analisa um site numa única página: IP e localização do servidor, DNS, certificados, cabeçalhos de segurança, portas, tecnologias, histórico em arquivos e mais de 40 verificações. Grátis, sem conta; MIT e auto-hospedável com Docker.","ok","https://web-check.xyz/",""],
 ["dns","FinalRecon","Reconocimiento web todo en uno.","All-in-one web recon.","Reconhecimento web tudo em um.","ok","https://github.com/thewhiteh4t/FinalRecon","","py"],
 ["dns","ICANN Lookup","Buscador oficial de ICANN para datos de registro (RDAP) de dominios, IP y ASN: registrador, fechas, estado y contactos cuando son públicos.","ICANN's official registration data lookup (RDAP) for domains, IPs and ASNs: registrar, dates, status and contacts when public.","Pesquisa oficial da ICANN de dados de registo (RDAP) de domínios, IP e ASN: registrador, datas, estado e contactos quando públicos.","ok","https://lookup.icann.org",""],
@@ -355,6 +356,9 @@ const LAUNCH = {
  },
  "Web-Check": {
   "domain": "https://web-check.xyz/check/{q}"
+ },
+ "ActiveDNS": {
+  "domain": "https://activedns.net/search/domain?q=*.{q}"
  },
  "Shodan": {
   "domain": "https://www.shodan.io/search?query=hostname%3A{q}",
