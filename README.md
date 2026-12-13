@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 314 · **Última revisión:** 2026-12-11
+**Herramientas:** 315 · **Última revisión:** 2026-12-11
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -270,6 +270,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Herramienta | Uso | Estado | Acceso | Instalación |
 |---|---|---|---|---|
 | [Tor Browser](https://www.torproject.org) | Acceso a sitios .onion. Úsalo dentro de una máquina virtual. | ✅ Activa | libre | 🧪 instalador oficial |
+| [BrowserBox](https://browserbox.io/go/gh-osintario?to=evaluate) | Navegador remoto aislado y autoalojado: abre sitios sospechosos en otro equipo y envía solo la imagen al tuyo, sin instalar nada en la máquina de investigación. La navegación puede salir por Tor (bbx tor-run). Producto comercial; evaluación disponible. | ✅ Activa | 💳 pago |  |
 | [Ahmia](https://ahmia.fi) | Buscador de sitios .onion con filtrado de abuso, y grafo de enlaces entre sitios. | ✅ Activa | libre |  |
 | [Onion Search Engine](https://onionsearchengine.com) | Buscador de la red Tor accesible desde la web normal. | ✅ Activa | libre |  |
 | [onion-lookup (AIL)](https://onion.ail-project.org) | Comprueba si un sitio .onion existe y muestra títulos, idioma y fechas vistas. Integrado en Multi-OSINT Lite. | ✅ Activa | libre |  |
