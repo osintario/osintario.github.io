@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 314 · **Última revisión:** 2026-12-11
+**Herramientas:** 319 · **Última revisión:** 2026-12-13
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -102,6 +102,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [AbuseIPDB](https://www.abuseipdb.com) | Reputación de una IP según los reportes de abuso de la comunidad (escaneos, fuerza bruta, spam), con fechas y categorías. Buscar es gratis; la API pide registro. | ✅ Activa | libre |  |
 | [URLhaus (abuse.ch)](https://urlhaus.abuse.ch) | Base pública de URLs que distribuyen malware, con el tipo de amenaza, el estado y quién lo reportó. De abuse.ch, gratis. | ✅ Activa | libre |  |
 | [ThreatFox (abuse.ch)](https://threatfox.abuse.ch) | Indicadores de compromiso (IP, dominios, URL, hashes) asociados a familias de malware y servidores C2. De abuse.ch, gratis. | ✅ Activa | libre |  |
+| [Ransomware.live](https://www.ransomware.live/) | Seguimiento de los sitios de filtración de ransomware: víctimas publicadas, grupos, notas de rescate, negociaciones y mapa de ataques; búsqueda por empresa o dominio. Gratis, sin cuenta, con API; proyecto de Julien Mousqueton. | ✅ Activa | libre |  |
+| [RansomLook](https://www.ransomlook.io/) | Rastreador abierto de grupos de ransomware (GPL-3.0): perfiles, publicaciones recientes de sus sitios de filtración, foros y mercados, con estadísticas. Gratis. Muestra direcciones .onion de sitios criminales: no las abras fuera de una VM. | ✅ Activa | libre |  |
 
 ## Código y secretos
 
@@ -181,6 +183,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Clearview AI | Reconocimiento facial. Incompatible con el RGPD en la UE. | ❌ Descartada | 💳 pago |  |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Descarga video y audio de miles de sitios (YouTube, X, TikTok…) para preservar evidencia antes de que la borren. Respeta derechos de autor y términos de uso. | ✅ Activa | libre | 🧪 Python |
 | [Reverse Video Search (MaxIntel)](https://maxintel.org/video-reverse-search.html) | Extrae fotogramas clave de un video, lee el texto en pantalla (OCR) y los lleva a la búsqueda inversa de imágenes; también ubica una captura dentro del video. Todo corre en tu navegador, sin subir el archivo. | ✅ Activa | libre |  |
+| [Video Person Tracker (MaxIntel)](https://maxintel.org/video-person-tracker.html) | Detecta y sigue a cada persona de un video y da las marcas de tiempo de cada aparición; puede comparar rostros con fotos de referencia. Todo en el navegador, gratis y sin subir el archivo. El reconocimiento facial es un dato biométrico (RGPD art. 9): úsalo solo con base legal. | ⚠️ Con precaución | libre |  |
 | [FaceFusion](https://github.com/facefusion/facefusion) | Plataforma de intercambio de caras y sincronización de labios (deepfakes), con filtro de contenido sexual. Licencia OpenRAIL-AS. Sirve para entender cómo se fabrican y probar detectores con material propio. Crear deepfakes de otra persona sin su consentimiento puede ser delito. | ⚠️ Con precaución | libre | 🧪 Python |
 
 ## GEOINT y transporte
@@ -216,6 +219,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Argos Atlas](https://argosatlas.com) | Mapa en vivo con más de 200.000 cámaras públicas (tráfico, turismo) junto a vuelos, barcos, sucesos e infraestructura. Sirve para verificar lugares y eventos; no lo uses para vigilar personas. Plan pago para funciones avanzadas; el sitio no permite verlo embebido en otras páginas. | ✅ Activa | 💳 pago |  |
 | [GDELT Project](https://www.gdeltproject.org) | Monitorea noticias de todo el mundo en más de 100 idiomas: eventos, temas, actores y tono por país, actualizado cada 15 minutos. Datos abiertos y herramientas de análisis gratuitas. | ✅ Activa | libre |  |
 | [VesselFinder](https://www.vesselfinder.com) | Posición de buques en tiempo real por AIS, con datos del barco y puertos. El historial y las funciones avanzadas son pagas. | ✅ Activa | 💳 pago |  |
+| [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) | A partir de un objeto, su sombra y la fecha y hora, marca en el globo todos los lugares donde esa sombra es posible. Versión web (MIT) del ShadowFinder de Bellingcat; corre en el navegador, sin subir la foto. | ✅ Activa | libre |  |
+| [TracePoint](https://kluter.github.io/TracePoint/) | Geolocaliza una foto por intersección de rumbos: marcas objetos de la foto en el mapa y las líneas se cruzan en la posición de la cámara. AGPL-3.0, proyecto nuevo (nov-2026); corre en el navegador, sin subir nada. Google Maps 3D y Street View son opcionales, con tu propia clave. | ✅ Activa | libre |  |
 
 ## Telegram
 
@@ -429,7 +434,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Herramienta | Uso | Estado | Acceso | Instalación |
 |---|---|---|---|---|
 | [Lookups.io](https://lookups.io) | Buscador de personas de pago: con un nombre, teléfono, dirección o email arma una ficha con edad, fecha de nacimiento, domicilio, teléfonos, emails y contraseñas filtradas en brechas. Muestra hasta dónde llega la exposición; no publica un formulario de baja (pídela por su página de contacto). Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 💳 pago |  |
-| [UserSearch.ai](https://usersearch.ai) | Plataforma de pago que reúne alias, email, teléfono, personas, vehículos, registros judiciales, filtraciones y más en una sola búsqueda. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [UserSearch](https://usersearch.com/) | Plataforma de pago que reúne alias, email, teléfono, personas, vehículos, registros judiciales, filtraciones y más en una sola búsqueda; algunas búsquedas de alias funcionan sin cuenta. Analytix Labs Ltd (Inglaterra y Gales). Baja: escribir al correo de privacidad (sección 14 de usersearch.com/privacy-policy). Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 | [OathNet](https://oathnet.org) | Busca en registros de brechas y logs de malware ladrón de credenciales (stealer logs), además de cuentas de Discord, Steam, Xbox y Roblox; plan gratis limitado. Detrás de una verificación anti-bots. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 | [CheckLeaked (WhatsApp Checker)](https://whatsapp.checkleaked.cc) | Con un número muestra si tiene WhatsApp, su foto de perfil pública, nombre, estado y si es cuenta de empresa; el mismo sitio busca emails, alias y teléfonos en brechas. Revisa qué muestra tu propio número y ajusta la privacidad de WhatsApp. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 💳 pago |  |
 | [Telespotter](https://github.com/thumpersecure/Telespotter) | Herramienta de línea de comandos (MIT) que rastrea un teléfono en buscadores de personas de EE. UU. (FastPeopleSearch, TruePeopleSearch, Whitepages) y en filtraciones, y une los resultados con nombre y domicilio. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | libre | 🧪 solo en VM |
