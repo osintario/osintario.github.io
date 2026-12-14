@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 319 · **Última revisión:** 2026-12-13
+**Herramientas:** 335 · **Última revisión:** 2026-12-14
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -64,6 +64,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [BOGON IP Score](https://bogon.com/tools/ip-score) | Revisa una IP contra listas públicas (abuso, proxies y VPN, Tor, nubes, spam…) y muestra la fuente y la fecha de cada lista. Gratis, sin cuenta. Proyecto independiente desde Islandia, sin razón social publicada; según su política, sus registros de diagnóstico guardan la IP de quien consulta hasta 90 días. | ✅ Activa | libre |  |
 | [Google Hacking Database (GHDB)](https://www.exploit-db.com/google-hacking-database) | Base de Exploit-DB con miles de Google dorks clasificados (archivos expuestos, paneles de acceso, mensajes de error). Ideal para aprender a buscar con operadores. Úsalos solo para revisar exposición propia o con autorización. | ✅ Activa | libre |  |
 | [Dorks Eye](https://github.com/BullsEye0/dorks-eye) | Script en Python que lanza Google dorks y junta los resultados (archivos expuestos, paneles, páginas vulnerables). AGPL-3.0, activo. Úsalo solo para revisar exposición propia o con autorización; Google puede bloquear búsquedas automáticas. | ✅ Activa | libre | 🧪 Python |
+| [IPLocation.net](https://www.iplocation.net/) | Ubicación aproximada, proveedor, ASN y tipo de red (centro de datos, residencial) de una IP o dominio; aclara que no identifica personas. Gratis, con publicidad. | ✅ Activa | libre |  |
 
 ## Dominios y DNS
 
@@ -152,6 +153,9 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Enola](https://github.com/TheYahya/enola) | Busca un alias en cientos de sitios desde la terminal, al estilo Sherlock pero en Go. MIT. | ✅ Activa | libre | 🧪 Go |
 | [HackUnderway CLI](https://github.com/HackUnderway/hackunderway-cli) | Consola en Python con 7 módulos (alias, X, TikTok, Instagram, email, teléfono, dominio) e informes TXT/PDF. El cliente es MIT, pero cada consulta usa créditos pagos de la API de Hack Underway. | ✅ Activa | 🔑 registro 💳 pago | 🧪 Python |
 | [FaceCheck.ID](https://facecheck.id) | Búsqueda inversa por rostro en sitios públicos para detectar perfiles falsos y estafas. Datos biométricos (RGPD art. 9): solo con base legal clara, como estafas, suplantación o una investigación encargada. Búsquedas completas pagas. | ⚠️ Con precaución | 💳 pago |  |
+| [Helix (alias)](https://github.com/thalha-a9/helix) | Alias en unos 12.000 sitios; cada coincidencia se vuelve a comprobar contra alias inventados y guarda la evidencia sellada. Se identifica con su propio nombre en cada pedido. MIT, muy activo. | ✅ Activa | libre | 🧪 Python |
+| [PhoneXtract](https://github.com/thakur2309/phonextract) | Datos básicos de un número de teléfono: país, región y operador. Sin licencia declarada; último cambio mar-2026. Útil para practicar. | ✅ Activa | libre | 🧪 Python |
+| [f*ck_data_brokers (darte de baja)](https://github.com/gary23w/f-ck_data_brokers) | Para protegerte: redacta y envía pedidos de baja y borrado a más de 700 data brokers registrados en EE. UU., citando tu ley (también RGPD). Envía desde tu propio correo con una contraseña de aplicación; tus datos quedan en tu equipo. MIT. | ✅ Activa | libre | 🧪 Python |
 
 ## Brechas
 
@@ -221,6 +225,8 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [VesselFinder](https://www.vesselfinder.com) | Posición de buques en tiempo real por AIS, con datos del barco y puertos. El historial y las funciones avanzadas son pagas. | ✅ Activa | 💳 pago |  |
 | [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) | A partir de un objeto, su sombra y la fecha y hora, marca en el globo todos los lugares donde esa sombra es posible. Versión web (MIT) del ShadowFinder de Bellingcat; corre en el navegador, sin subir la foto. | ✅ Activa | libre |  |
 | [TracePoint](https://kluter.github.io/TracePoint/) | Geolocaliza una foto por intersección de rumbos: marcas objetos de la foto en el mapa y las líneas se cruzan en la posición de la cámara. AGPL-3.0, proyecto nuevo (nov-2026); corre en el navegador, sin subir nada. Google Maps 3D y Street View son opcionales, con tu propia clave. | ✅ Activa | libre |  |
+| [PeakFinder](https://www.peakfinder.com/) | Nombra cada montaña del horizonte desde cualquier punto del mundo: sirve para geolocalizar fotos por el perfil de las sierras. Gratis en la web; apps pagas. | ✅ Activa | libre |  |
+| [OpenRailwayMap](https://www.openrailwaymap.org/) | Líneas, estaciones, señales y electrificación de trenes del mundo sobre OpenStreetMap, cargado por voluntarios (ODbL). Útil para geolocalizar por vías y catenarias. | ✅ Activa | libre |  |
 
 ## Telegram
 
@@ -313,6 +319,9 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Hopline](https://forensicworks.github.io/hopline/) | Rastreo de Bitcoin en el navegador: sigue el dinero transacción por transacción, marca patrones con su motivo, cruza listas de sanciones y ransomware y genera un informe verificable. Sin instalar ni servidor propio; Apache 2.0. | ✅ Activa | libre |  |
 | [MVT (Mobile Verification Toolkit)](https://github.com/mvt-project/mvt) | De Amnesty International: busca rastros de spyware como Pegasus en copias de seguridad y volcados de Android e iPhone. | ✅ Activa | libre | 🧪 Python |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Suite de ingeniería inversa de la NSA, gratuita y Apache 2.0: desensambla y descompila binarios para analizar malware. | ✅ Activa | libre | 🧪 instalador oficial |
+| [No More Ransom](https://www.nomoreransom.org/) | Proyecto de Europol, la policía de los Países Bajos y empresas de seguridad: descifradores gratuitos, Crypto Sheriff (identifica el ransomware con la nota o dos archivos cifrados) y cómo denunciar. En español y portugués. | ✅ Activa | libre |  |
+| [ANY.RUN](https://any.run/) | Sandbox interactivo de malware en la nube: abres un archivo o URL sospechosa y ves qué hace. En el plan gratis los análisis son públicos: no subas material de casos. | ✅ Activa | 🔑 registro 💳 pago |  |
+| [Zword](https://github.com/sai2fast/zword) | Desensamblador y analizador de binarios en Rust pensado para que agentes de IA hagan ingeniería inversa (alternativa a Ghidra). Apache 2.0, creado dic-2026: muy nuevo. | ✅ Activa | libre |  |
 
 ## Apps de citas (RGPD)
 
@@ -368,6 +377,11 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [hackingtool](https://github.com/Z4nzu/hackingtool) | Menú que instala y lanza cientos de herramientas de terceros, incluidas de phishing, DDoS, payloads y post-explotación. MIT, 80.000+ ★. La v2 verifica sumas en parte, pero aún ejecuta instaladores con sudo (y algún curl | sudo sh): solo en una VM descartable. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [Deep Eye](https://github.com/zakirkun/deep-eye) | Escáner de vulnerabilidades web que usa varios proveedores de IA para generar payloads y filtrar falsos positivos (50+ chequeos, informes estilo bug bounty, detección de CAPTCHA). Licencia MIT declarada en el README. Solo en sistemas propios o con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
 | [Decepticon](https://github.com/PurpleAILAB/Decepticon) | Agente autónomo de red team (LangGraph) con sandbox de Kali en Docker, grafo de ataque en Neo4j y C2 Sliver; Apache 2.0. Ofensivo: instalador curl | bash, monta el socket de Docker y corre partes como root; telemetría opcional (apagada por defecto). Solo en una VM y con autorización escrita. | ⚠️ Con precaución | 💳 pago | 🧪 solo en VM |
+| [Sniffnet](https://github.com/GyulyVGC/sniffnet) | Monitorea el tráfico de red de tu equipo en tiempo real: conexiones, servicios, países y consumo, con interfaz gráfica. Útil para ver a dónde se conecta una app sospechosa. Apache 2.0, 43.000+ ★. | ✅ Activa | libre | 🧪 instalador oficial |
+| [Violin](https://github.com/Strategic-Automation/violin) | Perfil de pentesting para el agente Hermes con un guardián (violin_guard) que valida alcance, fase y tarea antes de cada comando; MIT, creado jul-2026. Ofensivo; su Dockerfile instala con curl | sh. Solo en una VM y con autorización escrita. | ⚠️ Con precaución | libre | 🧪 solo en VM |
+| [RedAmon](https://github.com/samugit83/redamon) | Plataforma autoalojada de pentesting con IA: reconocimiento en paralelo hacia un grafo Neo4j y explotación desde un sandbox de Kali con aprobación humana; MIT, 3.700+ ★. Ofensivo: su docker-compose monta el socket de Docker (control del equipo anfitrión). Solo en una VM y con autorización escrita. | ⚠️ Con precaución | libre | 🧪 solo en VM |
+| [Vulnerator AI](https://github.com/irraz/vulnerator-ai) | Framework de pentesting automatizado con IA (Kali, Docker y el agente Hermes), con servidor MCP y laboratorios vulnerables para practicar; MIT, creado oct-2026. Ofensivo y muy nuevo. Solo en una VM y con autorización escrita. | ⚠️ Con precaución | libre | 🧪 solo en VM |
+| [0security](https://github.com/0sec-labs/0security) | Agentes de IA que buscan y corrigen fallas de seguridad en tu código e infraestructura de forma continua; Apache 2.0. Su instalador recomendado es curl | bash: léelo antes. Úsalo sobre sistemas propios. | ⚠️ Con precaución | libre | 🧪 Docker |
 
 ## Frameworks, IA y automatización
 
@@ -424,6 +438,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Cartel Watch: biblioteca OSINT](https://cartelwatch.net/library/) | Videos, PDF y recursos sobre cárteles mexicanos, narcotráfico, lavado y reclutamiento, incluida una guía de geolocalización. | ✅ Activa | libre |  |
 | [Gralhix: ejercicios de OSINT](https://www.gralhix.com/list-of-osint-exercises/) | Lista gratuita de ejercicios de OSINT de Sofia Santos (geolocalización, cronología, verificación), de 1 a 4 tareas por página y con soluciones completas. | ✅ Activa | libre |  |
 | [Megalodon (Wireshark en el navegador)](https://heindall92.github.io/megalodon/) | Laboratorio de Wireshark que corre entero en el navegador, sin instalar nada ni cuenta: 8 capturas, 32 lecciones y 58 retos con corrección al instante, de TCP a ataques web. Gratis; el repo declara licencia propia. | ✅ Activa | libre |  |
+| [OSINT Guide (métodos)](https://osintguide.com/en/methods) | Guías paso a paso de técnicas (geolocalizar una foto, verificar con búsqueda inversa, mapear un dominio) y un directorio de 3.000+ herramientas, en 6 idiomas con español y portugués. Gratis; no publica quién está detrás. | ✅ Activa | libre |  |
 
 ## ⚠️ Exposición de datos (doxxing)
 
@@ -443,6 +458,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Revealer.US](https://revealer.us) | Busca un alias o email en más de 1.000 sitios y lo cruza con brechas y registros de infostealers; también ofrece búsqueda de personas. Plan gratis limitado y planes pagos. Baja en revealer.us/opt-out. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 | [LeakCheck](https://leakcheck.io) | Buscador de brechas y stealer logs por email, alias o teléfono: muestra contraseñas, nombres, fecha de nacimiento, domicilio y los sitios donde se capturaron las credenciales. Empresa registrada en Inglaterra (UK GDPR). Gratis limitado y planes pagos. Baja: leakcheck.io/faq-removal. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
 | [Getcontact](https://www.getcontact.com) | App de identificación de llamadas que muestra cómo tienen agendado un número otras personas (sus "etiquetas"), porque los usuarios suben su agenda. Funciones premium pagas. Para gestionar o borrar tu perfil: getcontact.com/es/manage. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago |  |
+| [WhatsApp OSINT (kinghacker0)](https://github.com/kinghacker0/WhatsApp-OSINT) | Con un número consulta la foto de perfil, el estado, si es cuenta de empresa, los dispositivos vinculados y los ajustes de privacidad de WhatsApp, a través de una API paga de RapidAPI. Sin licencia; último cambio oct-2025. Revisa qué muestra tu propio número y ajusta la privacidad de WhatsApp. Categoría doxxing: lee el aviso. | ⚠️ Con precaución | 🔑 registro 💳 pago | 🧪 Python |
 
 ## Uso responsable
 
