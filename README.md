@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 335 · **Última revisión:** 2026-12-14
+**Herramientas:** 337 · **Última revisión:** 2026-12-15
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -187,6 +187,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | Clearview AI | Reconocimiento facial. Incompatible con el RGPD en la UE. | ❌ Descartada | 💳 pago |  |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Descarga video y audio de miles de sitios (YouTube, X, TikTok…) para preservar evidencia antes de que la borren. Respeta derechos de autor y términos de uso. | ✅ Activa | libre | 🧪 Python |
 | [Reverse Video Search (MaxIntel)](https://maxintel.org/video-reverse-search.html) | Extrae fotogramas clave de un video, lee el texto en pantalla (OCR) y los lleva a la búsqueda inversa de imágenes; también ubica una captura dentro del video. Todo corre en tu navegador, sin subir el archivo. | ✅ Activa | libre |  |
+| [Video Location Finder (MaxIntel)](https://maxintel.org/video-location-finder.html) | Ayuda a ubicar dónde se filmó un video: lo divide en escenas, lee carteles y texto (OCR), mira el paisaje y escucha el audio, y ordena los países probables con pistas y próximos pasos. Gratis, sin cuenta, todo en el navegador. Da pistas, no pruebas: úsalo para verificar material, no para rastrear personas. | ✅ Activa | libre |  |
 | [Video Person Tracker (MaxIntel)](https://maxintel.org/video-person-tracker.html) | Detecta y sigue a cada persona de un video y da las marcas de tiempo de cada aparición; puede comparar rostros con fotos de referencia. Todo en el navegador, gratis y sin subir el archivo. El reconocimiento facial es un dato biométrico (RGPD art. 9): úsalo solo con base legal. | ⚠️ Con precaución | libre |  |
 | [FaceFusion](https://github.com/facefusion/facefusion) | Plataforma de intercambio de caras y sincronización de labios (deepfakes), con filtro de contenido sexual. Licencia OpenRAIL-AS. Sirve para entender cómo se fabrican y probar detectores con material propio. Crear deepfakes de otra persona sin su consentimiento puede ser delito. | ⚠️ Con precaución | libre | 🧪 Python |
 
@@ -274,6 +275,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) | Base del Consorcio Internacional de Periodistas de Investigación con más de 810.000 sociedades offshore de los Panama, Paradise y Pandora Papers, con sus directivos, intermediarios y domicilios. Gratis. Que alguien figure no prueba que haya hecho algo ilegal. | ✅ Activa | libre |  |
 | [OCCRP Aleph Pro](https://aleph.occrp.org/) | Archivo de OCCRP con registros públicos de más de 200 fuentes, bases de datos y filtraciones para seguir el dinero. Desde 2025 el acceso se pide con un formulario y se aprueba caso por caso (periodistas e investigadores). | ✅ Activa | 🔑 registro |  |
 | [GLEIF LEI Search](https://search.gleif.org/) | Buscador oficial de los códigos LEI: identifica entidades legales de todo el mundo, su domicilio y quién es su matriz directa y última. Datos abiertos, gratis y sin registro. | ✅ Activa | libre |  |
+| [Baltic Firms](https://www.balticfirms.eu/en) | Empresas de Lituania, Letonia y Estonia en una búsqueda (nombre, código o IVA): estado, domicilio, actividad, balances, impuestos y empleados, cada dato con su registro oficial y fecha. Consulta gratis; API y planes pagos. Lo opera MB «Kinas ir ne tik» (Klaipėda, Lituania); tiene formulario para pedir que oculten datos personales. | ✅ Activa | 💳 pago |  |
 | [Companies House (Reino Unido)](https://find-and-update.company-information.service.gov.uk/) | Registro oficial de empresas del Reino Unido: directivos, accionistas con control significativo, cuentas presentadas e historial. Gratis y sin registro. | ✅ Activa | libre |  |
 
 ## Dark web
