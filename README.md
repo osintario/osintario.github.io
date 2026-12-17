@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 337 · **Última revisión:** 2026-12-15
+**Herramientas:** 338 · **Última revisión:** 2026-12-17
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -277,6 +277,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [GLEIF LEI Search](https://search.gleif.org/) | Buscador oficial de los códigos LEI: identifica entidades legales de todo el mundo, su domicilio y quién es su matriz directa y última. Datos abiertos, gratis y sin registro. | ✅ Activa | libre |  |
 | [Baltic Firms](https://www.balticfirms.eu/en) | Empresas de Lituania, Letonia y Estonia en una búsqueda (nombre, código o IVA): estado, domicilio, actividad, balances, impuestos y empleados, cada dato con su registro oficial y fecha. Consulta gratis; API y planes pagos. Lo opera MB «Kinas ir ne tik» (Klaipėda, Lituania); tiene formulario para pedir que oculten datos personales. | ✅ Activa | 💳 pago |  |
 | [Companies House (Reino Unido)](https://find-and-update.company-information.service.gov.uk/) | Registro oficial de empresas del Reino Unido: directivos, accionistas con control significativo, cuentas presentadas e historial. Gratis y sin registro. | ✅ Activa | libre |  |
+| [Companies Registry de Hong Kong (e-Search)](https://www.e-services.cr.gov.hk/) | Registro oficial de empresas de Hong Kong: búsqueda gratis por nombre de empresa e índices de documentos, cargas e inhabilitaciones; informe de la empresa (HK$22) y datos de directores (HK$11) con pago. | ✅ Activa | 💳 pago |  |
 
 ## Dark web
 
