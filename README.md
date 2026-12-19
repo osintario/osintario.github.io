@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 338 · **Última revisión:** 2026-12-17
+**Herramientas:** 342 · **Última revisión:** 2026-12-19
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -182,12 +182,14 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Hunchly](https://www.hunch.ly) | Captura y registro automático de la investigación. | 🟡 Con límites | 💳 pago |  |
 | [WebPreserver](https://webpreserver.com/) | Extensión que captura páginas y redes sociales completas como evidencia con fecha y metadatos, en lote. De pago. | ✅ Activa | 💳 pago |  |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Extensión que guarda una página web completa en un solo archivo HTML. Útil para preservar evidencia. | ✅ Activa | libre |  |
+| [ArchiveWeb.page](https://archiveweb.page/) | Extensión y app de escritorio de Webrecorder que archiva lo que navegas en formato WARC/WACZ, incluidas páginas dinámicas y con sesión; se reproduce con ReplayWeb.page. Gratis, AGPL-3.0, los archivos quedan en tu equipo. Útil para preservar evidencia. | ✅ Activa | libre | 🧪 instalador oficial |
 | [Batchkeep](https://telamanus.com/batchkeep/) | Extensión de Chrome que baja en lote los PDF y archivos enlazados en una página, a una carpeta local, con informe JSON y hashes. Gratis para una página; Pro (pago único) une pestañas y guarda lotes. Desarrollador individual (Nueva York); código cerrado; dice no enviar telemetría. | ✅ Activa | 💳 pago |  |
 | [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | Archivo web propio: guarda URLs en HTML, PDF, captura y WARC en tu servidor. | ✅ Activa | libre | 🧪 Docker |
 | Clearview AI | Reconocimiento facial. Incompatible con el RGPD en la UE. | ❌ Descartada | 💳 pago |  |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Descarga video y audio de miles de sitios (YouTube, X, TikTok…) para preservar evidencia antes de que la borren. Respeta derechos de autor y términos de uso. | ✅ Activa | libre | 🧪 Python |
 | [Reverse Video Search (MaxIntel)](https://maxintel.org/video-reverse-search.html) | Extrae fotogramas clave de un video, lee el texto en pantalla (OCR) y los lleva a la búsqueda inversa de imágenes; también ubica una captura dentro del video. Todo corre en tu navegador, sin subir el archivo. | ✅ Activa | libre |  |
 | [Video Location Finder (MaxIntel)](https://maxintel.org/video-location-finder.html) | Ayuda a ubicar dónde se filmó un video: lo divide en escenas, lee carteles y texto (OCR), mira el paisaje y escucha el audio, y ordena los países probables con pistas y próximos pasos. Gratis, sin cuenta, todo en el navegador. Da pistas, no pruebas: úsalo para verificar material, no para rastrear personas. | ✅ Activa | libre |  |
+| [PenReader (MaxIntel)](https://maxintel.org/penreader/) | Reconstruye lo que alguien escribe a mano a partir de un video del movimiento de la lapicera (incluso con la punta tapada). Demo gratuita, MIT, todo en el navegador sin subir el video; en su prueba leyó bien 16 de 23 palabras impresas cortas: tómalo como pista, no como prueba. | ✅ Activa | libre |  |
 | [Video Person Tracker (MaxIntel)](https://maxintel.org/video-person-tracker.html) | Detecta y sigue a cada persona de un video y da las marcas de tiempo de cada aparición; puede comparar rostros con fotos de referencia. Todo en el navegador, gratis y sin subir el archivo. El reconocimiento facial es un dato biométrico (RGPD art. 9): úsalo solo con base legal. | ⚠️ Con precaución | libre |  |
 | [FaceFusion](https://github.com/facefusion/facefusion) | Plataforma de intercambio de caras y sincronización de labios (deepfakes), con filtro de contenido sexual. Licencia OpenRAIL-AS. Sirve para entender cómo se fabrican y probar detectores con material propio. Crear deepfakes de otra persona sin su consentimiento puede ser delito. | ⚠️ Con precaución | libre | 🧪 Python |
 
@@ -228,6 +230,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [TracePoint](https://kluter.github.io/TracePoint/) | Geolocaliza una foto por intersección de rumbos: marcas objetos de la foto en el mapa y las líneas se cruzan en la posición de la cámara. AGPL-3.0, proyecto nuevo (nov-2026); corre en el navegador, sin subir nada. Google Maps 3D y Street View son opcionales, con tu propia clave. | ✅ Activa | libre |  |
 | [PeakFinder](https://www.peakfinder.com/) | Nombra cada montaña del horizonte desde cualquier punto del mundo: sirve para geolocalizar fotos por el perfil de las sierras. Gratis en la web; apps pagas. | ✅ Activa | libre |  |
 | [OpenRailwayMap](https://www.openrailwaymap.org/) | Líneas, estaciones, señales y electrificación de trenes del mundo sobre OpenStreetMap, cargado por voluntarios (ODbL). Útil para geolocalizar por vías y catenarias. | ✅ Activa | libre |  |
+| [Atrox](https://atroxintel.com/) | Mapas y datos abiertos sobre petroleros sancionados, ataques a refinerías rusas (cada uno con su fuente), aviones sancionados y billeteras cripto sancionadas; datasets JSON/CSV gratis y sin clave. Proyecto independiente pequeño, sin responsable identificado y con mirada ucraniana: contrasta las cifras con otras fuentes. | ✅ Activa | libre |  |
 
 ## Telegram
 
@@ -442,6 +445,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Gralhix: ejercicios de OSINT](https://www.gralhix.com/list-of-osint-exercises/) | Lista gratuita de ejercicios de OSINT de Sofia Santos (geolocalización, cronología, verificación), de 1 a 4 tareas por página y con soluciones completas. | ✅ Activa | libre |  |
 | [Megalodon (Wireshark en el navegador)](https://heindall92.github.io/megalodon/) | Laboratorio de Wireshark que corre entero en el navegador, sin instalar nada ni cuenta: 8 capturas, 32 lecciones y 58 retos con corrección al instante, de TCP a ataques web. Gratis; el repo declara licencia propia. | ✅ Activa | libre |  |
 | [OSINT Guide (métodos)](https://osintguide.com/en/methods) | Guías paso a paso de técnicas (geolocalizar una foto, verificar con búsqueda inversa, mapear un dominio) y un directorio de 3.000+ herramientas, en 6 idiomas con español y portugués. Gratis; no publica quién está detrás. | ✅ Activa | libre |  |
+| [Cyber Sanjay: casos de práctica](https://www.cybersanjay.com/practice) | Un caso corto de ciberseguridad por día (registros de inicio de sesión, DNS, relojes y zonas horarias) con evidencia ficticia y respuesta explicada; gratis, sin cuenta, en inglés. Lo hace Sanjay Singh (India), que vende cursos aparte en el mismo sitio. | ✅ Activa | libre |  |
 
 ## ⚠️ Exposición de datos (doxxing)
 
