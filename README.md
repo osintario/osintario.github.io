@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 342 · **Última revisión:** 2026-12-19
+**Herramientas:** 345 · **Última revisión:** 2026-12-21
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -125,6 +125,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Busca un nombre de usuario en cientos de sitios. | ✅ Activa | libre | 🧪 Python |
 | [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) | Une 19 proyectos (Maigret, WhatsMyName, Holehe y otros) en una sola terminal: 7.700+ sitios para alias, 200+ chequeos de email, deduplicados y revisados cada semana. Informes en HTML, JSON y PDF. Incluye sitios de citas y adultos: úsalo solo con finalidad legítima. | ✅ Activa | libre | 🧪 Python |
 | [User Scanner](https://github.com/kaifcodec/user-scanner) | Alias y email en una sola CLI: 2.500+ plataformas y 200+ sitios con chequeo de email. | ✅ Activa | libre | 🧪 Python |
+| [Parmak İzi](https://github.com/cybergah/parmakizi) | CLI que busca un alias en 87 plataformas con reglas que se reverifican cada semana contra una cuenta conocida; distingue «encontrado», «no encontrado» y «dudoso». Sin claves ni telemetría, con soporte de Tor o proxy. MIT. La versión web (en turco) también busca por nombre, email y teléfono. | ✅ Activa | libre | 🧪 Python |
 | [GoSearch](https://github.com/ibnaleem/gosearch) | Clon de Sherlock en Go, rápido y concurrente; cruza el alias con credenciales filtradas de Hudson Rock. | ✅ Activa | libre | 🧪 Go |
 | [Mr.Holmes](https://github.com/Lucksi/Mr.Holmes) | CLI (Linux, Windows, Termux) que busca un alias en cientos de sitios y suma consultas de teléfono, dominio e IP; GPL-3.0. El instalador pide sudo: úsalo en una VM. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [Marple](https://github.com/soxoj/marple) | Junta enlaces a perfiles de un alias consultando 10+ buscadores (Google, Bing, DuckDuckGo…). | ✅ Activa | libre | 🧪 Python |
@@ -155,7 +156,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [FaceCheck.ID](https://facecheck.id) | Búsqueda inversa por rostro en sitios públicos para detectar perfiles falsos y estafas. Datos biométricos (RGPD art. 9): solo con base legal clara, como estafas, suplantación o una investigación encargada. Búsquedas completas pagas. | ⚠️ Con precaución | 💳 pago |  |
 | [Helix (alias)](https://github.com/thalha-a9/helix) | Alias en unos 12.000 sitios; cada coincidencia se vuelve a comprobar contra alias inventados y guarda la evidencia sellada. Se identifica con su propio nombre en cada pedido. MIT, muy activo. | ✅ Activa | libre | 🧪 Python |
 | [PhoneXtract](https://github.com/thakur2309/phonextract) | Datos básicos de un número de teléfono: país, región y operador. Sin licencia declarada; último cambio mar-2026. Útil para practicar. | ✅ Activa | libre | 🧪 Python |
-| [f*ck_data_brokers (darte de baja)](https://github.com/gary23w/f-ck_data_brokers) | Para protegerte: redacta y envía pedidos de baja y borrado a más de 700 data brokers registrados en EE. UU., citando tu ley (también RGPD). Envía desde tu propio correo con una contraseña de aplicación; tus datos quedan en tu equipo. MIT. | ✅ Activa | libre | 🧪 Python |
+| [f*ck_data_brokers (darte de baja)](https://databrokers.dev/) | Para protegerte: prepara, envía (si lo configuras y confirmas) y sigue pedidos de baja y borrado a más de 700 data brokers de los registros oficiales de California, Oregón y Texas, citando tu ley (también RGPD). Guarda respuestas y recordatorios en tu equipo; también genera una página de envío manual sin credenciales y funciona como servidor MCP. MIT. El autor vende aparte un servicio pago que lo hace por vos (no evaluado). | ✅ Activa | libre | 🧪 Python |
 
 ## Brechas
 
@@ -262,6 +263,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Filmot](https://filmot.com) | Busca frases dentro de los subtítulos de YouTube (automáticos y manuales): más de 1.700 millones de transcripciones, con filtros por canal e idioma. Gratis; la cuenta solo suma notas y alertas. | ✅ Activa | libre |  |
 | [NetSoc OSINT](https://github.com/XDeadHackerX/NetSoc_OSINT) | Herramienta de consola para buscar perfiles públicos en redes sociales por alias. GPL-3.0; sin cambios desde sep-2023. | 🟡 Con límites | libre | 🧪 Python |
 | [Social Searcher](https://www.social-searcher.com/) | Busca menciones de una palabra, marca o alias en redes y la web, con filtros por red, tipo de publicación y sentimiento. Gratis con límite diario; planes pagos para alertas. | ✅ Activa | 💳 pago |  |
+| [Arctic Shift (archivo de Reddit)](https://arctic-shift.photon-reddit.com/search) | Archivo de publicaciones y comentarios públicos de Reddit desde 2005, con búsqueda web por subreddit, autor, fecha y texto (incluye contenido ya borrado), API limitada y descargas masivas. Gratis, sin cuenta; proyecto independiente con formulario de baja. | ✅ Activa | libre |  |
 
 ## Empresas y registros
 
@@ -388,6 +390,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [RedAmon](https://github.com/samugit83/redamon) | Plataforma autoalojada de pentesting con IA: reconocimiento en paralelo hacia un grafo Neo4j y explotación desde un sandbox de Kali con aprobación humana; MIT, 3.700+ ★. Ofensivo: su docker-compose monta el socket de Docker (control del equipo anfitrión). Solo en una VM y con autorización escrita. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [Vulnerator AI](https://github.com/irraz/vulnerator-ai) | Framework de pentesting automatizado con IA (Kali, Docker y el agente Hermes), con servidor MCP y laboratorios vulnerables para practicar; MIT, creado oct-2026. Ofensivo y muy nuevo. Solo en una VM y con autorización escrita. | ⚠️ Con precaución | libre | 🧪 solo en VM |
 | [0security](https://github.com/0sec-labs/0security) | Agentes de IA que buscan y corrigen fallas de seguridad en tu código e infraestructura de forma continua; Apache 2.0. Su instalador recomendado es curl | bash: léelo antes. Úsalo sobre sistemas propios. | ⚠️ Con precaución | libre | 🧪 Docker |
+| [es-chromium web scan (EyalSec)](https://eyalsec.com/tools/es-chromium) | Escáner en línea de DOM XSS: abre la página en un Chromium instrumentado, inserta marcadores en URL, referrer y mensajes y simula clics sin enviar formularios. 3 análisis por semana sin cuenta. Guarda URL, IP y resultados (enlace 7 días, registros 90). Código cerrado; EyalSec, Israel. Solo en sistemas propios o con autorización escrita. | ✅ Activa | libre |  |
 
 ## Frameworks, IA y automatización
 
