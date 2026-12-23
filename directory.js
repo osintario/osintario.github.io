@@ -5,7 +5,7 @@
    instalación (9.º campo, opcional): "py" Python · "go" Go · "docker" Docker · "vm" solo en máquina virtual · "app" instalador oficial
    (enlaza cada ficha con la guía de instalación segura)
    Para sumar una herramienta: agrega una fila y actualiza REVIEWED. */
-const REVIEWED = "2026-12-21";
+const REVIEWED = "2026-12-23";
 const CATS = {
   col: ["Colecciones", "Collections", "Coleções"],
   infra: ["Infraestructura", "Infrastructure", "Infraestrutura"],
@@ -491,7 +491,6 @@ const SPONSORS = {};
 const EMBED = {
  "PeakFinder": "https://www.peakfinder.com/",
  "OpenRailwayMap": "https://www.openrailwaymap.org/",
- "IPLocation.net": "https://www.iplocation.net/",
  "No More Ransom": "https://www.nomoreransom.org/",
  "CyberChef": "https://gchq.github.io/CyberChef/",
  "Hopline": "https://forensicworks.github.io/hopline/",
