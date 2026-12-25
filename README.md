@@ -22,7 +22,7 @@ Las herramientas más sensibles (búsqueda de personas, apps de citas, reconocim
 
 > *Federico Dosio · Profesor de Investigación con Fuentes Abiertas (IFA), Instituto Universitario de la Policía Federal Argentina (IUPFA)*
 
-**Herramientas:** 345 · **Última revisión:** 2026-12-23
+**Herramientas:** 347 · **Última revisión:** 2026-12-25
 
 Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descartada (no se enlaza). Acceso: 🔑 requiere registro · 💳 de pago o con funciones pagas. Instalación: 🧪 la herramienta se instala; sigue la [guía de instalación segura](https://osintario.github.io/instalacion-segura.html).
 
@@ -283,6 +283,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [Baltic Firms](https://www.balticfirms.eu/en) | Empresas de Lituania, Letonia y Estonia en una búsqueda (nombre, código o IVA): estado, domicilio, actividad, balances, impuestos y empleados, cada dato con su registro oficial y fecha. Consulta gratis; API y planes pagos. Lo opera MB «Kinas ir ne tik» (Klaipėda, Lituania); tiene formulario para pedir que oculten datos personales. | ✅ Activa | 💳 pago |  |
 | [Companies House (Reino Unido)](https://find-and-update.company-information.service.gov.uk/) | Registro oficial de empresas del Reino Unido: directivos, accionistas con control significativo, cuentas presentadas e historial. Gratis y sin registro. | ✅ Activa | libre |  |
 | [Companies Registry de Hong Kong (e-Search)](https://www.e-services.cr.gov.hk/) | Registro oficial de empresas de Hong Kong: búsqueda gratis por nombre de empresa e índices de documentos, cargas e inhabilitaciones; informe de la empresa (HK$22) y datos de directores (HK$11) con pago. | ✅ Activa | 💳 pago |  |
+| [SEC EDGAR (búsqueda de texto completo)](https://www.sec.gov/edgar/search/) | Buscador oficial de la SEC de EE. UU.: texto completo de los documentos que presentan las empresas cotizadas y sus directivos desde 2001 (informes anuales 10-K, hechos relevantes 8-K, cambios de CEO, filiales, accionistas). Gratis, sin cuenta. | ✅ Activa | libre |  |
 
 ## Dark web
 
@@ -330,6 +331,7 @@ Estados: ✅ activa · 🟡 con límites · ⚠️ con precaución · ❌ descar
 | [No More Ransom](https://www.nomoreransom.org/) | Proyecto de Europol, la policía de los Países Bajos y empresas de seguridad: descifradores gratuitos, Crypto Sheriff (identifica el ransomware con la nota o dos archivos cifrados) y cómo denunciar. En español y portugués. | ✅ Activa | libre |  |
 | [ANY.RUN](https://any.run/) | Sandbox interactivo de malware en la nube: abres un archivo o URL sospechosa y ves qué hace. En el plan gratis los análisis son públicos: no subas material de casos. | ✅ Activa | 🔑 registro 💳 pago |  |
 | [Zword](https://github.com/sai2fast/zword) | Desensamblador y analizador de binarios en Rust pensado para que agentes de IA hagan ingeniería inversa (alternativa a Ghidra). Apache 2.0, creado dic-2026: muy nuevo. | ✅ Activa | libre |  |
+| [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | Revisa en el navegador si un PDF «tachado» todavía guarda el texto debajo de los recuadros negros, texto recortado fuera de la página, comentarios sin aplanar y metadatos de autor (Info/XMP). No sube el archivo, MIT, sin cuenta; de Sophon LLC (empresa del producto pago Cue Office). Proyecto de dic-2026: es una pista, confírmala abriendo el PDF. | ✅ Activa | libre |  |
 
 ## Apps de citas (RGPD)
 
